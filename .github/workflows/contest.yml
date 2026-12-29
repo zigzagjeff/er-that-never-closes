@@ -2,7 +2,7 @@
 name: One turn
 on:
   schedule:
-    - cron: '17 * * * *'     # not on the hour, when GitHub is busiest and may drop runs
+    - cron: '7 * * * *'      # not on the hour, when GitHub is busiest and may drop runs
   workflow_dispatch:
 permissions:
   contents: write
