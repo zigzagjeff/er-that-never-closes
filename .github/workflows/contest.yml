@@ -1,0 +1,33 @@
+# One turn of the contest every hour. To stop it: Actions, One turn, Disable workflow.
+name: One turn
+on:
+  schedule:
+    - cron: '17 * * * *'     # not on the hour, when GitHub is busiest and may drop runs
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: contest
+jobs:
+  turn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node run.js
+        env:
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
+          DAY_CAP: '0.10'
+          MONTH_CAP: '2'
+      - name: Save the record
+        if: always()
+        run: |
+          git config user.name contest
+          git config user.email contest@users.noreply.github.com
+          git add data
+          git diff --cached --quiet || git commit -qm "Turn at $(date -u +%FT%H:%MZ)"
+          for try in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done   # somebody else pushed first
+          git push -q
