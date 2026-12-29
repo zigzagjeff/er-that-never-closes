@@ -1,0 +1,282 @@
+{
+ "week": 1,
+ "turn": 1,
+ "count": 1,
+ "start": {
+  "score": 83.6,
+  "mean": 75.6,
+  "longest": 449,
+  "left": 0.0757,
+  "sick": 28.9
+ },
+ "players": {
+  "glm": {
+   "best": {
+    "nurses": [
+     5,
+     5,
+     5,
+     3,
+     3,
+     3
+    ],
+    "doctors": [
+     2,
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "beds": 45,
+    "rooms": 0,
+    "hold": 0,
+    "head": 100000,
+    "newest": false,
+    "rescue": 0
+   },
+   "plans": [
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       5,
+       3,
+       3,
+       3
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       1,
+       1
+      ],
+      "beds": 45,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": null
+    }
+   ],
+   "day": 5032,
+   "tries": 1,
+   "kept": 0,
+   "missed": 0,
+   "steps": [],
+   "board": {
+    "score": 83.6,
+    "mean": 75.6,
+    "longest": 449,
+    "left": 0.0757,
+    "sick": 28.9
+   }
+  },
+  "deepseek": {
+   "best": {
+    "nurses": [
+     5,
+     5,
+     5,
+     3,
+     3,
+     3
+    ],
+    "doctors": [
+     2,
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "beds": 45,
+    "rooms": 0,
+    "hold": 0,
+    "head": 100000,
+    "newest": false,
+    "rescue": 0
+   },
+   "plans": [
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       5,
+       3,
+       3,
+       3
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       1,
+       1
+      ],
+      "beds": 45,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": null
+    }
+   ],
+   "day": 5000,
+   "tries": 0,
+   "kept": 0,
+   "missed": 0,
+   "steps": [],
+   "board": {
+    "score": 83.6,
+    "mean": 75.6,
+    "longest": 449,
+    "left": 0.0757,
+    "sick": 28.9
+   }
+  },
+  "inkling": {
+   "best": {
+    "nurses": [
+     5,
+     5,
+     5,
+     3,
+     3,
+     3
+    ],
+    "doctors": [
+     2,
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "beds": 45,
+    "rooms": 0,
+    "hold": 0,
+    "head": 100000,
+    "newest": false,
+    "rescue": 0
+   },
+   "plans": [
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       5,
+       3,
+       3,
+       3
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       1,
+       1
+      ],
+      "beds": 45,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": null
+    }
+   ],
+   "day": 5000,
+   "tries": 0,
+   "kept": 0,
+   "missed": 0,
+   "steps": [],
+   "board": {
+    "score": 83.6,
+    "mean": 75.6,
+    "longest": 449,
+    "left": 0.0757,
+    "sick": 28.9
+   }
+  },
+  "random": {
+   "best": {
+    "nurses": [
+     5,
+     5,
+     5,
+     3,
+     3,
+     3
+    ],
+    "doctors": [
+     2,
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "beds": 45,
+    "rooms": 0,
+    "hold": 0,
+    "head": 100000,
+    "newest": false,
+    "rescue": 0
+   },
+   "plans": [
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       5,
+       3,
+       3,
+       3
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       1,
+       1
+      ],
+      "beds": 45,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": null
+    }
+   ],
+   "day": 5000,
+   "tries": 0,
+   "kept": 0,
+   "missed": 0,
+   "steps": [],
+   "board": {
+    "score": 83.6,
+    "mean": 75.6,
+    "longest": 449,
+    "left": 0.0757,
+    "sick": 28.9
+   }
+  }
+ }
+}
