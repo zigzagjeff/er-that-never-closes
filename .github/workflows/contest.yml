@@ -22,12 +22,16 @@ jobs:
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
           DAY_CAP: '0.10'
           MONTH_CAP: '2'
+      - name: Rewrite the front page
+        if: always()
+        continue-on-error: true      # a broken page must never stop the record from being saved
+        run: node page.js
       - name: Save the record
         if: always()
         run: |
           git config user.name contest
           git config user.email contest@users.noreply.github.com
-          git add data
+          git add data README.md
           git diff --cached --quiet || git commit -qm "Turn at $(date -u +%FT%H:%MZ)"
           for try in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done   # somebody else pushed first
           git push -q
