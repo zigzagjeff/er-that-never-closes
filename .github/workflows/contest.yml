@@ -1,33 +1,40 @@
-# One turn of the contest every hour. To stop it: Actions, One turn, Disable workflow.
+# One turn of the contest every hour. Each turn starts the next one; GitHub's own timer only restarts a broken chain.
+# To stop it: Actions, One turn, Disable workflow. To start it again: enable it, then Run workflow.
 name: One turn
 on:
   schedule:
-    - cron: '7 * * * *'      # not on the hour, when GitHub is busiest and may drop runs
+    - cron: '7 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: contest
 jobs:
   turn:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    concurrency: contest
+    outputs:
+      early: ${{ steps.last.outputs.early }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main      # the newest record, not the one from when this run was asked for
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node run.js
+      - id: last         # a second start within 40 minutes does nothing, so there is never more than one chain
+        run: node -e "const w = JSON.parse(require('fs').readFileSync('data/now.json')); console.log('early=' + (Date.now() - Date.parse(w.updated) < 24e5))" >> "$GITHUB_OUTPUT"
+      - if: steps.last.outputs.early != 'true'
+        run: node run.js
         env:
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
           DAY_CAP: '0.10'
           MONTH_CAP: '2'
       - name: Rewrite the front page
-        if: always()
+        if: always() && steps.last.outputs.early != 'true'
         continue-on-error: true      # a broken page must never stop the record from being saved
         run: node page.js
       - name: Save the record
-        if: always()
+        if: always() && steps.last.outputs.early != 'true'
         run: |
           git config user.name contest
           git config user.email contest@users.noreply.github.com
@@ -35,3 +42,14 @@ jobs:
           git diff --cached --quiet || git commit -qm "Turn at $(date -u +%FT%H:%MZ)"
           for try in 1 2 3; do git push -q && exit 0; git pull -q --rebase; done   # somebody else pushed first
           git push -q
+  next:
+    needs: turn
+    if: always() && needs.turn.outputs.early != 'true'
+    runs-on: ubuntu-latest
+    environment: next-turn           # its wait timer, 57 minutes, is the clock. Waiting uses no machine
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow run contest.yml --ref main -R "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
