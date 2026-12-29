@@ -14,10 +14,10 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 
 | Player | Wait score | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|
-| Inkling 2 Mini | **1 h 24** | 7.6% | 29 min | 7 h 29 | 0 |
-| Random guessing | **1 h 24** | 7.6% | 29 min | 7 h 29 | 0 |
 | GLM-5.3-Flash | **1 h 24** | 7.6% | 29 min | 7 h 29 | 1 |
 | DeepSeek V4.1 Flash | **1 h 24** | 7.6% | 29 min | 7 h 29 | 1 |
+| Inkling 2 Mini | **1 h 24** | 7.6% | 29 min | 7 h 29 | 1 |
+| Random guessing | **1 h 24** | 7.6% | 29 min | 7 h 29 | 1 |
 | Typical random week | 1 h 24 |  |  |  | 1 |
 | No changes | 1 h 24 | 7.6% | 29 min | 7 h 29 |  |
 
@@ -31,10 +31,11 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **Inkling 2 Mini**, Tuesday 4:43 PM. “Keep sick-first sorting, add evening&#47;night doctors, trim low-demand daytime nurses, and free beds to fund them.”<br>Drop a nurse at 7 am; drop a nurse at 3 pm; add a doctor at 7 pm; add a doctor at 11 pm; close 4 ward beds; anyone waiting 2 hours goes next. **Refused, 1.1 min worse on the second test.**
 - **DeepSeek V4.1 Flash**, Tuesday 3:53 PM. “Shift one low-wait morning nurse to the overcrowded 7 pm shift, opening more evening rooms at no added cost.”<br>Move a nurse from 7 am to 11 pm. **Refused, 1.2 min better, but not clearly.**
 - **GLM-5.3-Flash**, Tuesday 12:29 PM. “Move a doctor from the quieter 3 pm shift to the 7 pm shift, which has the worst 156-minute wait, keeping the budget unchanged.”<br>Move a doctor from 3 pm to 7 pm. **Refused, 23.1 min worse.**
 
-_Updated Tuesday, December 29 at 3:53 PM in Iowa (21:53 UTC). A turn is planned every hour._
+_Updated Tuesday, December 29 at 4:43 PM in Iowa (22:43 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
