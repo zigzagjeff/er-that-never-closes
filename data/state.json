@@ -1,7 +1,7 @@
 {
  "week": 1,
- "turn": 11,
- "count": 14,
+ "turn": 12,
+ "count": 16,
  "start": {
   "score": 83.6,
   "mean": 75.6,
@@ -230,8 +230,8 @@
      "since": null
     }
    ],
-   "day": 5184,
-   "tries": 3,
+   "day": 5216,
+   "tries": 4,
    "kept": 0,
    "missed": 0,
    "steps": [],
@@ -248,8 +248,8 @@
     "nurses": [
      5,
      5,
-     5,
-     3,
+     4,
+     4,
      3,
      3
     ],
@@ -295,19 +295,51 @@
       "rescue": 0
      },
      "since": null
+    },
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       4,
+       4,
+       3,
+       3
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       1,
+       1
+      ],
+      "beds": 45,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": "2026-12-30T07:23:13.310Z"
     }
    ],
-   "day": 5184,
-   "tries": 3,
-   "kept": 0,
+   "day": 5304,
+   "tries": 4,
+   "kept": 1,
    "missed": 0,
-   "steps": [],
+   "steps": [
+    [
+     4,
+     63.7
+    ]
+   ],
    "board": {
-    "score": 83.6,
-    "mean": 75.6,
-    "longest": 449,
-    "left": 0.0757,
-    "sick": 28.9
+    "score": 63.7,
+    "mean": 57.2,
+    "longest": 348,
+    "left": 0.0574,
+    "sick": 18.7
    }
   }
  }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:24:51.455Z",
+ "updated": "2026-12-30T07:23:00.455Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0063,
+ "spent": 0.0067,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -253,7 +253,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 3,
+   "tries": 4,
    "kept": 0,
    "missed": 0,
    "plan": {
@@ -321,15 +321,15 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 3,
-   "kept": 0,
+   "tries": 4,
+   "kept": 1,
    "missed": 0,
    "plan": {
     "nurses": [
      5,
      5,
-     5,
-     3,
+     4,
+     4,
      3,
      3
     ],
@@ -375,17 +375,67 @@
       "rescue": 0
      },
      "since": null
+    },
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       4,
+       4,
+       3,
+       3
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       1,
+       1
+      ],
+      "beds": 45,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": "2026-12-30T07:23:13.310Z"
     }
    ],
-   "steps": [],
-   "score": 83.6,
-   "mean": 75.6,
-   "longest": 449,
-   "left": 0.0757,
-   "sick": 28.9
+   "steps": [
+    [
+     4,
+     63.7
+    ]
+   ],
+   "score": 63.7,
+   "mean": 57.2,
+   "longest": 348,
+   "left": 0.0574,
+   "sick": 18.7
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-30T07:23:13.310Z",
+   "who": "random",
+   "idea": 4,
+   "text": "Move a nurse from 3 pm to 7 pm",
+   "why": "",
+   "kept": true,
+   "result": "KEPT, 20.8 min better"
+  },
+  {
+   "at": "2026-12-30T07:23:13.159Z",
+   "who": "inkling",
+   "idea": 4,
+   "text": "Add two nurses at 7 pm; add two nurses at 11 pm; add two nurses at 3 am; drop a doctor at 11 am; drop a doctor at 3 pm",
+   "why": "Restore all rooms every shift by balancing nurses, trade away a few doctors while keeping sick-first priority and same beds.",
+   "kept": false,
+   "result": "refused, 10.7 min worse"
+  },
   {
    "at": "2026-12-30T06:25:20.536Z",
    "who": "deepseek",
