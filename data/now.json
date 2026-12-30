@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:20:38.915Z",
+ "updated": "2026-12-30T09:18:19.672Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.007,
+ "spent": 0.0086,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -153,7 +153,7 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 4,
+   "tries": 5,
    "kept": 1,
    "missed": 0,
    "plan": {
@@ -418,6 +418,15 @@
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-30T09:18:50.380Z",
+   "who": "deepseek",
+   "idea": 5,
+   "text": "Move a doctor from 11 pm to 7 pm",
+   "why": "Move one doctor from lightly loaded 11 pm to the 7 pm peak, where waits are longest, at no extra cost.",
+   "kept": false,
+   "result": "refused, 8.2 min worse"
+  },
   {
    "at": "2026-12-30T08:20:42.837Z",
    "who": "glm",

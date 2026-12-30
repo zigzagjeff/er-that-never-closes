@@ -14,7 +14,7 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
-| DeepSeek V4.1 Flash | **41 min** |  | 3.2% | 13 min | 3 h 23 | 4 |
+| DeepSeek V4.1 Flash | **41 min** | 41 min | 3.2% | 13 min | 3 h 23 | 5 |
 | Random guessing | **1 h 04** |  | 5.7% | 19 min | 5 h 48 | 4 |
 | Inkling 2 Mini | **1 h 24** |  | 7.6% | 29 min | 7 h 29 | 4 |
 | GLM-5.3-Flash | **1 h 24** | 1 h 24 | 7.6% | 29 min | 7 h 29 | 5 |
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **DeepSeek V4.1 Flash**, Wednesday 3:18 AM. “Move one doctor from lightly loaded 11 pm to the 7 pm peak, where waits are longest, at no extra cost.”<br>Move a doctor from 11 pm to 7 pm. **Refused, 8.2 min worse.**
 - **GLM-5.3-Flash**, Wednesday 2:20 AM. “Cut one idle-capable day nurse per day shift to meet budget; add rescue rule so long-waiting evening patients jump the queue, easing the 156-minute 7pm peak.”<br>Drop a nurse at 7 am; drop a nurse at 11 am; drop a nurse at 3 pm; anyone waiting 2 hours goes next. **Refused, 15.9 min worse.**
 - **Inkling 2 Mini**, Wednesday 1:23 AM. “Restore all rooms every shift by balancing nurses, trade away a few doctors while keeping sick-first priority and same beds.”<br>Add two nurses at 7 pm; add two nurses at 11 pm; add two nurses at 3 am; drop a doctor at 11 am; drop a doctor at 3 pm. **Refused, 10.7 min worse.**
 - **DeepSeek V4.1 Flash**, Wednesday 12:25 AM. “Shift one evening doctor to the 7pm peak and add a rescue threshold to prevent long minor waits.”<br>Move a doctor from 11 pm to 7 pm; anyone waiting 3 hours goes next. **Refused, 4.8 min worse.**
 - **GLM-5.3-Flash**, Tuesday 11:27 PM. “Shift one day and one night nurse to the bottleneck 7pm shift, and add a 180-minute rescue rule for long waiters.”<br>Move a nurse from 11 am to 7 pm; drop a nurse at 3 am; anyone waiting 3 hours goes next. **Refused, 10.7 min better, but the very sick waited longer.**
 - **Inkling 2 Mini**, Tuesday 10:29 PM. “Free rescue rule pulls already-long-waited patients forward in evening peaks without changing staffing or budget.”<br>Anyone waiting 1 hour goes next. **Refused, 1.5 min better, but not clearly.**
-- **DeepSeek V4.1 Flash**, Tuesday 9:32 PM. “Shift one nurse and one doctor from quieter overnight shifts to the busy evening shift, keeping total cost unchanged.”<br>Move a nurse from 3 am to 7 pm; move a doctor from 11 pm to 7 pm. **Refused, 1.8 min better, but not clearly.**
 
-_Updated Wednesday, December 30 at 2:20 AM in Iowa (08:20 UTC). A turn is planned every hour._
+_Updated Wednesday, December 30 at 3:18 AM in Iowa (09:18 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER

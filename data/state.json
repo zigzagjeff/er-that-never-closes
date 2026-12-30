@@ -1,7 +1,7 @@
 {
  "week": 1,
- "turn": 13,
- "count": 17,
+ "turn": 14,
+ "count": 18,
  "start": {
   "score": 83.6,
   "mean": 75.6,
@@ -158,8 +158,8 @@
      "since": "2026-12-30T00:39:08.797Z"
     }
    ],
-   "day": 5216,
-   "tries": 4,
+   "day": 5248,
+   "tries": 5,
    "kept": 1,
    "missed": 0,
    "steps": [
