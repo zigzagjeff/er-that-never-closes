@@ -14,7 +14,7 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
-| DeepSeek V4.1 Flash | **36 min** | 41 min | 2.6% | 12 min | 3 h 00 | 9 |
+| DeepSeek V4.1 Flash | **36 min** | 41 min | 2.6% | 12 min | 3 h 00 | 10 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 9 |
 | Random guessing | **58 min** | 1 h 04 | 5.1% | 17 min | 5 h 33 | 9 |
 | GLM-5.3-Flash | **1 h 02** | 1 h 24 | 5.1% | 17 min | 5 h 00 | 10 |
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **DeepSeek V4.1 Flash**, Wednesday 5:44 PM. “Add a 120-minute rescue rule so long-waiting minor cases jump ahead, reducing abandonment and extreme waits without changing budget.”<br>Anyone waiting 2 hours goes next. **Refused, 0.5 min better, but not clearly.**
 - **GLM-5.3-Flash**, Wednesday 4:46 PM. “11pm has worst wait; one fewer day nurse funds a fourth night nurse, opening 12 rooms instead of 8.”<br>Move a nurse from 7 am to 11 pm. **Kept, 7.1 min better.**
 - **Inkling 2 Mini**, Wednesday 3:48 PM. “Add a night doctor to reduce the 11 pm wait without changing nurses or beds.”<br>Add a doctor at 11 pm. **Kept, 5.4 min better.**
 - **DeepSeek V4.1 Flash**, Wednesday 2:51 PM. “Move a doctor from the lightly loaded 11 pm shift to the congested 3 pm shift without extra spending.”<br>Move a doctor from 11 pm to 3 pm. **Refused, 0.2 min worse.**
 - **GLM-5.3-Flash**, Wednesday 1:53 PM. “Trade four spare day nurses for a third 3pm doctor to attack the worst 72-minute afternoon waits; room coverage stays adequate.”<br>Drop a nurse at 7 am; drop a nurse at 11 am; move a doctor from 7 pm to 3 pm. **Refused, 14.9 min worse.**
 - **Inkling 2 Mini**, Wednesday 12:56 PM. “Add one nurse at the 7pm peak, fund it by closing 4 ward beds, and add a rescue rule so long waits move up.”<br>Add a nurse at 7 pm; close 4 ward beds; anyone waiting 2 hours goes next. **Kept, 21.2 min better.**
-- **DeepSeek V4.1 Flash**, Wednesday 11:58 AM. “Favor shorter minor cases slightly while rescuing anyone at 120 minutes, reducing average and tail waits safely.”<br>Call longest wait first, with minor cases 1 hour ahead; anyone waiting 2 hours goes next. **Refused, 5.3 min better, but not clearly.**
 
-_Updated Wednesday, December 30 at 4:46 PM in Iowa (22:46 UTC). A turn is planned every hour._
+_Updated Wednesday, December 30 at 5:43 PM in Iowa (23:43 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
