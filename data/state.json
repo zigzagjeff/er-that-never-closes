@@ -1,7 +1,7 @@
 {
  "week": 1,
- "turn": 4,
- "count": 5,
+ "turn": 5,
+ "count": 6,
  "start": {
   "score": 83.6,
   "mean": 75.6,
@@ -83,19 +83,19 @@
      5,
      5,
      5,
-     3,
-     3,
-     3
+     4,
+     4,
+     4
     ],
     "doctors": [
      2,
      3,
      2,
      2,
-     1,
+     2,
      1
     ],
-    "beds": 45,
+    "beds": 41,
     "rooms": 0,
     "hold": 0,
     "head": 100000,
@@ -129,19 +129,51 @@
       "rescue": 0
      },
      "since": null
+    },
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       5,
+       4,
+       4,
+       4
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       2,
+       1
+      ],
+      "beds": 41,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": "2026-12-30T00:39:08.797Z"
     }
    ],
-   "day": 5032,
-   "tries": 1,
-   "kept": 0,
+   "day": 5152,
+   "tries": 2,
+   "kept": 1,
    "missed": 0,
-   "steps": [],
+   "steps": [
+    [
+     2,
+     40.7
+    ]
+   ],
    "board": {
-    "score": 83.6,
-    "mean": 75.6,
-    "longest": 449,
-    "left": 0.0757,
-    "sick": 28.9
+    "score": 40.7,
+    "mean": 36.5,
+    "longest": 203,
+    "left": 0.0316,
+    "sick": 13
    }
   },
   "inkling": {

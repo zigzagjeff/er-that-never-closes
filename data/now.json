@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:41:20.559Z",
+ "updated": "2026-12-30T00:38:46.539Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0023,
+ "spent": 0.0035,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -153,27 +153,27 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 1,
-   "kept": 0,
+   "tries": 2,
+   "kept": 1,
    "missed": 0,
    "plan": {
     "nurses": [
      5,
      5,
      5,
-     3,
-     3,
-     3
+     4,
+     4,
+     4
     ],
     "doctors": [
      2,
      3,
      2,
      2,
-     1,
+     2,
      1
     ],
-    "beds": 45,
+    "beds": 41,
     "rooms": 0,
     "hold": 0,
     "head": 100000,
@@ -207,14 +207,46 @@
       "rescue": 0
      },
      "since": null
+    },
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       5,
+       4,
+       4,
+       4
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       2,
+       1
+      ],
+      "beds": 41,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": "2026-12-30T00:39:08.797Z"
     }
    ],
-   "steps": [],
-   "score": 83.6,
-   "mean": 75.6,
-   "longest": 449,
-   "left": 0.0757,
-   "sick": 28.9
+   "steps": [
+    [
+     2,
+     40.7
+    ]
+   ],
+   "score": 40.7,
+   "mean": 36.5,
+   "longest": 203,
+   "left": 0.0316,
+   "sick": 13
   },
   {
    "id": "inkling",
@@ -354,6 +386,15 @@
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-30T00:39:08.797Z",
+   "who": "deepseek",
+   "idea": 2,
+   "text": "Add a nurse at 7 pm; add a nurse at 11 pm; add a nurse at 3 am; add a doctor at 11 pm; close 4 ward beds",
+   "why": "Closing four little-used ward beds funds extra evening and night nurses plus a night doctor, clearing long queues.",
+   "kept": true,
+   "result": "KEPT, 36.9 min better"
+  },
   {
    "at": "2026-12-29T23:41:21.744Z",
    "who": "glm",
