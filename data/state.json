@@ -1,7 +1,7 @@
 {
  "week": 1,
- "turn": 15,
- "count": 20,
+ "turn": 16,
+ "count": 21,
  "start": {
   "score": 83.6,
   "mean": 75.6,
@@ -64,8 +64,8 @@
      "since": null
     }
    ],
-   "day": 5160,
-   "tries": 5,
+   "day": 5192,
+   "tries": 6,
    "kept": 0,
    "missed": 0,
    "steps": [],
