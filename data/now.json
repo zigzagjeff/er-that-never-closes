@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:32:03.220Z",
+ "updated": "2026-12-30T04:29:53.083Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0051,
+ "spent": 0.0053,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -253,7 +253,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 2,
+   "tries": 3,
    "kept": 0,
    "missed": 0,
    "plan": {
@@ -321,7 +321,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 2,
+   "tries": 3,
    "kept": 0,
    "missed": 0,
    "plan": {
@@ -386,6 +386,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-30T04:29:55.437Z",
+   "who": "random",
+   "idea": 3,
+   "text": "Add a nurse at 3 am; close 4 ward beds",
+   "why": "",
+   "kept": false,
+   "result": "refused, 1.4 min better on the second test, but not clearly"
+  },
+  {
+   "at": "2026-12-30T04:29:55.278Z",
+   "who": "inkling",
+   "idea": 3,
+   "text": "Anyone waiting 1 hour goes next",
+   "why": "Free rescue rule pulls already-long-waited patients forward in evening peaks without changing staffing or budget.",
+   "kept": false,
+   "result": "refused, 1.5 min better, but not clearly"
+  },
   {
    "at": "2026-12-30T03:32:15.422Z",
    "who": "deepseek",
