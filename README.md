@@ -10,14 +10,14 @@ New here? Start with [one waiting room at 3 am](https://jlintelligence.net/er-wa
 
 One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62. A new problem starts Monday, January 4.
 
-**DeepSeek V4.1 Flash leads, 28 minutes better than random guessing.**
+**DeepSeek V4.1 Flash leads, 22 minutes better than random guessing.**
 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **36 min** | 41 min | 2.6% | 12 min | 3 h 00 | 7 |
-| Random guessing | **1 h 04** | 1 h 04 | 5.7% | 19 min | 5 h 48 | 6 |
+| Random guessing | **58 min** | 1 h 04 | 5.1% | 17 min | 5 h 33 | 7 |
 | GLM-5.3-Flash | **1 h 09** | 1 h 24 | 6.3% | 20 min | 5 h 49 | 7 |
-| Inkling 2 Mini | **1 h 24** | 1 h 24 | 7.6% | 29 min | 7 h 29 | 6 |
+| Inkling 2 Mini | **1 h 24** | 1 h 24 | 7.6% | 29 min | 7 h 29 | 7 |
 | Typical random week | 1 h 16 | 1 h 17 |  |  |  | 7 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
 
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **Inkling 2 Mini**, Wednesday 10:02 AM. “Favor minor cases and rescue long waiters in the evening peak to cut the heavy 156&#47;139-minute waits.”<br>Drop a nurse at 7 am; drop a nurse at 3 pm; drop a nurse at 7 pm; drop a nurse at 3 am; call longest wait first, with minor cases 12 hours ahead; anyone waiting 90 minutes goes next. **Refused, 58.6 min worse.**
 - **DeepSeek V4.1 Flash**, Wednesday 9:05 AM. “Shift one nurse from the low-wait 7 am shift to the 7 pm shift, the longest-wait arrival period.”<br>Move a nurse from 7 am to 7 pm. **Kept, 3.6 min better.**
 - **GLM-5.3-Flash**, Wednesday 8:07 AM. “Evening waits dominate &#40;156&#47;139 min&#41;, so shift one doctor and one nurse from slower late-morning shifts into the 7 pm slot at no extra cost.”<br>Move a nurse from 3 pm to 7 pm; move a doctor from 11 am to 7 pm. **Kept, 16.7 min better.**
 - **Inkling 2 Mini**, Wednesday 7:09 AM. “Trim nurses, rebalance evening doctor staffing, close 4 beds, rescue long waits so evenings clear faster.”<br>Drop a nurse at 3 pm; drop a nurse at 11 pm; drop a nurse at 3 am; add a doctor at 7 pm; add a doctor at 11 pm; close 4 ward beds; anyone waiting 2 hours goes next. **Refused, 43.5 min worse.**
 - **DeepSeek V4.1 Flash**, Wednesday 6:12 AM. “Use freed bed savings to keep all 14 rooms staffed overnight, targeting the evening peak without raising doctor costs.”<br>Add a nurse at 7 pm; add a nurse at 11 pm; add a nurse at 3 am; drop a doctor at 11 pm. **Refused, 0.3 min better, but not clearly.**
 - **GLM-5.3-Flash**, Wednesday 5:14 AM. “Move one day doctor to the evening shift, where waits peak at 156 minutes.”<br>Move a doctor from 11 am to 7 pm. **Refused, 8.8 min worse.**
-- **Inkling 2 Mini**, Wednesday 4:16 AM. “Cut one nurse in peak day and night, keep sick-first order, reserve rooms and use 60-minute rescue for long minor waits.”<br>Drop a nurse at 3 pm; drop a nurse at 3 am; hold 4 rooms for minor cases; anyone waiting 1 hour goes next. **Refused, 52.3 min worse.**
 
-_Updated Wednesday, December 30 at 9:04 AM in Iowa (15:04 UTC). A turn is planned every hour._
+_Updated Wednesday, December 30 at 10:02 AM in Iowa (16:02 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
