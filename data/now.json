@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:57:49.287Z",
+ "updated": "2026-12-30T18:55:57.987Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.014,
+ "spent": 0.0142,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -316,15 +316,15 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 7,
-   "kept": 0,
+   "tries": 8,
+   "kept": 1,
    "missed": 0,
    "plan": {
     "nurses": [
      5,
      5,
      5,
-     3,
+     4,
      3,
      3
     ],
@@ -336,12 +336,12 @@
      1,
      1
     ],
-    "beds": 45,
+    "beds": 41,
     "rooms": 0,
     "hold": 0,
     "head": 100000,
     "newest": false,
-    "rescue": 0
+    "rescue": 120
    },
    "plans": [
     {
@@ -370,21 +370,53 @@
       "rescue": 0
      },
      "since": null
+    },
+    {
+     "plan": {
+      "nurses": [
+       5,
+       5,
+       5,
+       4,
+       3,
+       3
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       2,
+       1,
+       1
+      ],
+      "beds": 41,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 120
+     },
+     "since": "2026-12-30T18:56:02.999Z"
     }
    ],
-   "steps": [],
-   "score": 83.6,
-   "mean": 75.6,
-   "longest": 449,
-   "left": 0.0757,
-   "sick": 28.9
+   "steps": [
+    [
+     8,
+     56.6
+    ]
+   ],
+   "score": 56.6,
+   "mean": 50.7,
+   "longest": 244,
+   "left": 0.0423,
+   "sick": 17.3
   },
   {
    "id": "random",
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 7,
+   "tries": 8,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -512,6 +544,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-30T18:56:05.104Z",
+   "who": "random",
+   "idea": 8,
+   "text": "Move a nurse from 3 pm to 3 am; call longest wait first, with sick patients 1 hour ahead",
+   "why": "",
+   "kept": false,
+   "result": "refused, 2.6 min worse"
+  },
+  {
+   "at": "2026-12-30T18:56:02.999Z",
+   "who": "inkling",
+   "idea": 8,
+   "text": "Add a nurse at 7 pm; close 4 ward beds; anyone waiting 2 hours goes next",
+   "why": "Add one nurse at the 7pm peak, fund it by closing 4 ward beds, and add a rescue rule so long waits move up.",
+   "kept": true,
+   "result": "KEPT, 21.2 min better"
+  },
   {
    "at": "2026-12-30T17:58:27.864Z",
    "who": "deepseek",
