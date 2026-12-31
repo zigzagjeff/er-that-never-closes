@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:39:10.857Z",
+ "updated": "2026-12-31T15:36:53.451Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0287,
+ "spent": 0.0291,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -85,7 +85,7 @@
    "name": "GLM-5.3-Flash",
    "maker": "Z.ai",
    "model": "z-ai/glm-5.3-flash",
-   "tries": 15,
+   "tries": 16,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -700,6 +700,15 @@
  ],
  "recent": [
   {
+   "at": "2026-12-31T15:36:56.004Z",
+   "who": "glm",
+   "idea": 16,
+   "text": "Anyone waiting 90 minutes goes next",
+   "why": "Budget is tight so keep staffing; a 90-minute rescue rule cuts long night and evening waits, reducing costly walkouts.",
+   "kept": false,
+   "result": "refused, 1.6 min worse"
+  },
+  {
    "at": "2026-12-31T14:39:15.260Z",
    "who": "random",
    "idea": 15,
@@ -1049,15 +1058,6 @@
    "why": "Use freed bed savings to keep all 14 rooms staffed overnight, targeting the evening peak without raising doctor costs.",
    "kept": false,
    "result": "refused, 0.3 min better, but not clearly"
-  },
-  {
-   "at": "2026-12-30T11:14:14.157Z",
-   "who": "glm",
-   "idea": 6,
-   "text": "Move a doctor from 11 am to 7 pm",
-   "why": "Move one day doctor to the evening shift, where waits peak at 156 minutes.",
-   "kept": false,
-   "result": "refused, 8.8 min worse"
   }
  ],
  "weeks": []
