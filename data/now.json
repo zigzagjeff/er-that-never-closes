@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:23:55.958Z",
+ "updated": "2026-12-31T02:21:21.476Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0173,
+ "spent": 0.0192,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -216,7 +216,7 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 10,
+   "tries": 11,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -607,6 +607,15 @@
  ],
  "recent": [
   {
+   "at": "2026-12-31T02:21:55.264Z",
+   "who": "deepseek",
+   "idea": 11,
+   "text": "Move a doctor from 11 pm to 3 pm; anyone waiting 3 hours goes next",
+   "why": "Move a doctor from low-volume late night to the 3 pm peak and rescue patients waiting 180 minutes.",
+   "kept": false,
+   "result": "refused, 0.5 min worse"
+  },
+  {
    "at": "2026-12-31T01:23:57.253Z",
    "who": "glm",
    "idea": 11,
@@ -956,15 +965,6 @@
    "why": "Keep sick-first sorting, add evening/night doctors, trim low-demand daytime nurses, and free beds to fund them.",
    "kept": false,
    "result": "refused, 1.1 min worse on the second test"
-  },
-  {
-   "at": "2026-12-29T21:53:43.818Z",
-   "who": "deepseek",
-   "idea": 1,
-   "text": "Move a nurse from 7 am to 11 pm",
-   "why": "Shift one low-wait morning nurse to the overcrowded 7 pm shift, opening more evening rooms at no added cost.",
-   "kept": false,
-   "result": "refused, 1.2 min better, but not clearly"
   }
  ],
  "weeks": []
