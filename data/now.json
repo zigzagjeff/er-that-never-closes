@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:05:52.511Z",
+ "updated": "2026-12-31T23:04:16.808Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.035,
+ "spent": 0.0353,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -413,7 +413,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 17,
+   "tries": 18,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -544,7 +544,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 17,
+   "tries": 18,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -703,6 +703,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-31T23:04:22.366Z",
+   "who": "random",
+   "idea": 18,
+   "text": "Move a doctor from 7 pm to 11 am; call longest wait first, with minor cases 150 minutes ahead",
+   "why": "",
+   "kept": false,
+   "result": "refused, 28.1 min worse"
+  },
+  {
+   "at": "2026-12-31T23:04:22.203Z",
+   "who": "inkling",
+   "idea": 18,
+   "text": "Drop a nurse at 3 pm; drop a nurse at 7 pm; drop a nurse at 11 pm; anyone waiting 90 minutes goes next",
+   "why": "Trim one 3pm day-shift nurse and one 11pm night nurse, keep doctors and beds, pull rescue earlier to cut long waits.",
+   "kept": false,
+   "result": "refused, 55.6 min worse"
+  },
   {
    "at": "2026-12-31T22:06:26.173Z",
    "who": "deepseek",
@@ -1044,24 +1062,6 @@
    "why": "Trade four spare day nurses for a third 3pm doctor to attack the worst 72-minute afternoon waits; room coverage stays adequate.",
    "kept": false,
    "result": "refused, 14.9 min worse"
-  },
-  {
-   "at": "2026-12-30T18:56:05.104Z",
-   "who": "random",
-   "idea": 8,
-   "text": "Move a nurse from 3 pm to 3 am; call longest wait first, with sick patients 1 hour ahead",
-   "why": "",
-   "kept": false,
-   "result": "refused, 2.6 min worse"
-  },
-  {
-   "at": "2026-12-30T18:56:02.999Z",
-   "who": "inkling",
-   "idea": 8,
-   "text": "Add a nurse at 7 pm; close 4 ward beds; anyone waiting 2 hours goes next",
-   "why": "Add one nurse at the 7pm peak, fund it by closing 4 ward beds, and add a rescue rule so long waits move up.",
-   "kept": true,
-   "result": "KEPT, 21.2 min better"
   }
  ],
  "weeks": []
