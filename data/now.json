@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:09:32.105Z",
+ "updated": "2026-12-31T07:54:18.646Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0224,
+ "spent": 0.0229,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -247,7 +247,7 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 12,
+   "tries": 13,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -638,6 +638,15 @@
  ],
  "recent": [
   {
+   "at": "2026-12-31T07:54:48.202Z",
+   "who": "deepseek",
+   "idea": 13,
+   "text": "Call longest wait first, with minor cases 30 minutes ahead; anyone waiting 90 minutes goes next",
+   "why": "Favor quicker minor cases slightly while a 90-minute rescue prevents anyone from waiting too long.",
+   "kept": false,
+   "result": "refused, 1.9 min better, but not clearly"
+  },
+  {
    "at": "2026-12-31T07:09:34.261Z",
    "who": "glm",
    "idea": 13,
@@ -987,15 +996,6 @@
    "why": "Free rescue rule pulls already-long-waited patients forward in evening peaks without changing staffing or budget.",
    "kept": false,
    "result": "refused, 1.5 min better, but not clearly"
-  },
-  {
-   "at": "2026-12-30T03:32:15.422Z",
-   "who": "deepseek",
-   "idea": 3,
-   "text": "Move a nurse from 3 am to 7 pm; move a doctor from 11 pm to 7 pm",
-   "why": "Shift one nurse and one doctor from quieter overnight shifts to the busy evening shift, keeping total cost unchanged.",
-   "kept": false,
-   "result": "refused, 1.8 min better, but not clearly"
   }
  ],
  "weeks": []
