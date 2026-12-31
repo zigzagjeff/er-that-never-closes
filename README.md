@@ -15,10 +15,10 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 17 |
+| GLM-5.3-Flash | **46 min** | 1 h 24 | 4.2% | 14 min | 3 h 53 | 18 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 17 |
 | Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 17 |
-| GLM-5.3-Flash | **56 min** | 1 h 24 | 4.6% | 17 min | 4 h 50 | 17 |
-| Typical random week | 59 min | 1 h 17 |  |  |  | 17 |
+| Typical random week | 58 min | 1 h 17 |  |  |  | 18 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
 
 Lower is better, except for ideas. **Wait score** is the average wait, where anyone who gives up counts as four hours, or as their real wait if that was longer. **Gave up** is the share who left before a doctor saw them. **Very sick wait** is the average for levels 1 and 2. **Longest wait in a day** is an average over 200 days.
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **GLM-5.3-Flash**, Thursday 3:08 PM. “Evening waits are worst; closing four ward beds frees funds for extra 7pm and 11pm doctors to cut those waits.”<br>Add a doctor at 11 pm; add a doctor at 3 am; close 4 ward beds. **Kept, 9.4 min better.**
 - **Inkling 2 Mini**, Thursday 2:10 PM. “Slightly soften the sick-first boost and shorten rescue threshold to keep the worst late-night waits down without costly changes.”<br>Call longest wait first, with sick patients 12 hours ahead; anyone waiting 90 minutes goes next. **Refused, 0.3 min better, but not clearly.**
 - **DeepSeek V4.1 Flash**, Thursday 1:13 PM. “Lower the rescue threshold to 90 minutes to cut long waits and abandonment without changing staffing costs.”<br>Anyone waiting 90 minutes goes next. **Refused, 0.1 min better, but not clearly.**
 - **GLM-5.3-Flash**, Thursday 12:15 PM. “Evening&#47;night waits are worst; reserve rooms for minors so they stop queueing behind long room occupants, plus rescue cap on extreme waits.”<br>Hold 2 rooms for minor cases; anyone waiting 2 hours goes next. **Refused, 1.6 min better, but not clearly.**
 - **Inkling 2 Mini**, Thursday 11:18 AM. “Trim one day and one night nurse, add a night doctor, keep sick-first priority and rescue for late waits.”<br>Drop a nurse at 3 pm; drop a nurse at 3 am; add a doctor at 3 am. **Refused, 13.7 min worse.**
 - **DeepSeek V4.1 Flash**, Thursday 10:20 AM. “Move one nurse from lightly loaded 7 am shift to 11 pm, where waits are longest.”<br>Move a nurse from 7 am to 11 pm. **Refused, 1.3 min better, but not clearly.**
-- **GLM-5.3-Flash**, Thursday 9:36 AM. “Budget is tight so keep staffing; a 90-minute rescue rule cuts long night and evening waits, reducing costly walkouts.”<br>Anyone waiting 90 minutes goes next. **Refused, 1.6 min worse.**
 
-_Updated Thursday, December 31 at 2:10 PM in Iowa (20:10 UTC). A turn is planned every hour._
+_Updated Thursday, December 31 at 3:08 PM in Iowa (21:08 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
