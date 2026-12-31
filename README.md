@@ -15,8 +15,8 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 15 |
-| Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 14 |
-| Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 14 |
+| Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 15 |
+| Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 15 |
 | GLM-5.3-Flash | **56 min** | 1 h 24 | 4.6% | 17 min | 4 h 50 | 15 |
 | Typical random week | 1 h 03 | 1 h 17 |  |  |  | 15 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **Inkling 2 Mini**, Thursday 8:39 AM. “Night shifts &#40;7pm, 11pm&#41; show the worst waits; shift one nurse from 7pm to 11pm while keeping 25 nurses total.”<br>Move a nurse from 7 pm to 11 pm. **Refused, 5.4 min worse.**
 - **DeepSeek V4.1 Flash**, Thursday 7:41 AM. “Close four more beds to fund afternoon&#47;evening doctors and a morning nurse, with rescue to cap long waits.”<br>Add a nurse at 7 am; add a doctor at 3 pm; add a doctor at 7 pm; close 4 ward beds; anyone waiting 2 hours goes next. **Kept, 7.6 min better.**
 - **GLM-5.3-Flash**, Thursday 6:43 AM. “Back to 24 nurses to fit budget, keeping the rescue rule that may curb the long evening waits.”<br>Anyone waiting 2 hours goes next. **Refused, 0.4 min worse.**
 - **Inkling 2 Mini**, Thursday 5:45 AM. “Cut one nurse each day and night, keep doctors, and protect peak afternoon plus evening coverage for late arrivals.”<br>Drop a nurse at 7 am; drop a nurse at 7 pm; drop a nurse at 3 am. **Refused, 29.0 min worse.**
 - **DeepSeek V4.1 Flash**, Thursday 4:48 AM. “Rescue long-waiting minor cases at two hours, preventing abandonment without delaying critical patients.”<br>Anyone waiting 2 hours goes next. **Refused, 4.0 min better, but not clearly.**
 - **GLM-5.3-Flash**, Thursday 3:50 AM. “A rescue rule caps long waits before minor cases quit, cutting 240-minute penalties and peak waits free, without touching the nurse-doctor mix.”<br>Anyone waiting 3 hours goes next. **Refused, 1.5 min better, but not clearly.**
-- **Inkling 2 Mini**, Thursday 2:52 AM. “Cut one day and one night nurse to fit the budget while keeping sickest-first priority and short rescue buffer.”<br>Drop a nurse at 7 am; drop a nurse at 3 am. **Refused, 10.1 min worse.**
 
-_Updated Thursday, December 31 at 7:40 AM in Iowa (13:40 UTC). A turn is planned every hour._
+_Updated Thursday, December 31 at 8:39 AM in Iowa (14:39 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER

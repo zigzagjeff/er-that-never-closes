@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:40:59.887Z",
+ "updated": "2026-12-31T14:39:10.857Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0284,
+ "spent": 0.0287,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -409,7 +409,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 14,
+   "tries": 15,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -540,7 +540,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 14,
+   "tries": 15,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -699,6 +699,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-31T14:39:15.260Z",
+   "who": "random",
+   "idea": 15,
+   "text": "Anyone waiting 390 minutes goes next",
+   "why": "",
+   "kept": false,
+   "result": "refused, 0.1 min worse"
+  },
+  {
+   "at": "2026-12-31T14:39:15.030Z",
+   "who": "inkling",
+   "idea": 15,
+   "text": "Move a nurse from 7 pm to 11 pm",
+   "why": "Night shifts (7pm, 11pm) show the worst waits; shift one nurse from 7pm to 11pm while keeping 25 nurses total.",
+   "kept": false,
+   "result": "refused, 5.4 min worse"
+  },
   {
    "at": "2026-12-31T13:41:41.003Z",
    "who": "deepseek",
@@ -1040,24 +1058,6 @@
    "why": "Move one day doctor to the evening shift, where waits peak at 156 minutes.",
    "kept": false,
    "result": "refused, 8.8 min worse"
-  },
-  {
-   "at": "2026-12-30T10:16:24.086Z",
-   "who": "random",
-   "idea": 5,
-   "text": "Hold 1 room for minor cases",
-   "why": "",
-   "kept": false,
-   "result": "refused, 2.5 min better, but not clearly"
-  },
-  {
-   "at": "2026-12-30T10:16:23.850Z",
-   "who": "inkling",
-   "idea": 5,
-   "text": "Drop a nurse at 3 pm; drop a nurse at 3 am; hold 4 rooms for minor cases; anyone waiting 1 hour goes next",
-   "why": "Cut one nurse in peak day and night, keep sick-first order, reserve rooms and use 60-minute rescue for long minor waits.",
-   "kept": false,
-   "result": "refused, 52.3 min worse"
   }
  ],
  "weeks": []
