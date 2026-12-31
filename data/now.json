@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:12:05.512Z",
+ "updated": "2026-12-31T07:09:32.105Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0222,
+ "spent": 0.0224,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -85,7 +85,7 @@
    "name": "GLM-5.3-Flash",
    "maker": "Z.ai",
    "model": "z-ai/glm-5.3-flash",
-   "tries": 12,
+   "tries": 13,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -638,6 +638,15 @@
  ],
  "recent": [
   {
+   "at": "2026-12-31T07:09:34.261Z",
+   "who": "glm",
+   "idea": 13,
+   "text": "Move a nurse from 11 am to 3 am",
+   "why": "Nights have the worst waits and fewest nurses; moving one from the quiet 11am shift to 11pm keeps the nurse total at 24.",
+   "kept": false,
+   "result": "refused, 0.6 min worse"
+  },
+  {
    "at": "2026-12-31T06:12:10.201Z",
    "who": "random",
    "idea": 12,
@@ -987,15 +996,6 @@
    "why": "Shift one nurse and one doctor from quieter overnight shifts to the busy evening shift, keeping total cost unchanged.",
    "kept": false,
    "result": "refused, 1.8 min better, but not clearly"
-  },
-  {
-   "at": "2026-12-30T02:34:40.387Z",
-   "who": "glm",
-   "idea": 3,
-   "text": "Anyone waiting 3 hours goes next",
-   "why": "Kept the rescue rule but dropped the extra evening doctor to fit budget; evening waits should shrink via long-wait triage.",
-   "kept": false,
-   "result": "refused, 0.9 min better, but not clearly"
   }
  ],
  "weeks": []
