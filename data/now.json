@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:36:53.451Z",
+ "updated": "2026-12-31T16:19:44.993Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0291,
+ "spent": 0.03,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -247,7 +247,7 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 15,
+   "tries": 16,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -700,6 +700,15 @@
  ],
  "recent": [
   {
+   "at": "2026-12-31T16:20:19.838Z",
+   "who": "deepseek",
+   "idea": 16,
+   "text": "Move a nurse from 7 am to 11 pm",
+   "why": "Move one nurse from lightly loaded 7 am shift to 11 pm, where waits are longest.",
+   "kept": false,
+   "result": "refused, 1.3 min better, but not clearly"
+  },
+  {
    "at": "2026-12-31T15:36:56.004Z",
    "who": "glm",
    "idea": 16,
@@ -1049,15 +1058,6 @@
    "why": "Trim nurses, rebalance evening doctor staffing, close 4 beds, rescue long waits so evenings clear faster.",
    "kept": false,
    "result": "refused, 43.5 min worse"
-  },
-  {
-   "at": "2026-12-30T12:12:09.383Z",
-   "who": "deepseek",
-   "idea": 6,
-   "text": "Add a nurse at 7 pm; add a nurse at 11 pm; add a nurse at 3 am; drop a doctor at 11 pm",
-   "why": "Use freed bed savings to keep all 14 rooms staffed overnight, targeting the evening peak without raising doctor costs.",
-   "kept": false,
-   "result": "refused, 0.3 min better, but not clearly"
   }
  ],
  "weeks": []
