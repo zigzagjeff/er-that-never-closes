@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:54:18.646Z",
+ "updated": "2026-12-31T08:52:29.455Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0229,
+ "spent": 0.0247,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -378,7 +378,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 12,
+   "tries": 13,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -509,7 +509,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 12,
+   "tries": 13,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -637,6 +637,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2026-12-31T08:52:56.278Z",
+   "who": "random",
+   "idea": 13,
+   "text": "Anyone waiting 18 hours goes next",
+   "why": "",
+   "kept": false,
+   "result": "refused, 0.0 min worse"
+  },
+  {
+   "at": "2026-12-31T08:52:56.075Z",
+   "who": "inkling",
+   "idea": 13,
+   "text": "Drop a nurse at 7 am; drop a nurse at 3 am",
+   "why": "Cut one day and one night nurse to fit the budget while keeping sickest-first priority and short rescue buffer.",
+   "kept": false,
+   "result": "refused, 10.1 min worse"
+  },
   {
    "at": "2026-12-31T07:54:48.202Z",
    "who": "deepseek",
@@ -978,24 +996,6 @@
    "why": "Shift one day and one night nurse to the bottleneck 7pm shift, and add a 180-minute rescue rule for long waiters.",
    "kept": false,
    "result": "refused, 10.7 min better, but the very sick waited longer"
-  },
-  {
-   "at": "2026-12-30T04:29:55.437Z",
-   "who": "random",
-   "idea": 3,
-   "text": "Add a nurse at 3 am; close 4 ward beds",
-   "why": "",
-   "kept": false,
-   "result": "refused, 1.4 min better on the second test, but not clearly"
-  },
-  {
-   "at": "2026-12-30T04:29:55.278Z",
-   "who": "inkling",
-   "idea": 3,
-   "text": "Anyone waiting 1 hour goes next",
-   "why": "Free rescue rule pulls already-long-waited patients forward in evening peaks without changing staffing or budget.",
-   "kept": false,
-   "result": "refused, 1.5 min better, but not clearly"
   }
  ],
  "weeks": []
