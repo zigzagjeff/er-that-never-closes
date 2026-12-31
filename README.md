@@ -16,9 +16,9 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **36 min** | 41 min | 2.6% | 12 min | 3 h 00 | 13 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 13 |
-| GLM-5.3-Flash | **56 min** | 1 h 24 | 4.6% | 17 min | 4 h 50 | 13 |
+| GLM-5.3-Flash | **56 min** | 1 h 24 | 4.6% | 17 min | 4 h 50 | 14 |
 | Random guessing | **58 min** | 1 h 04 | 5.1% | 17 min | 5 h 33 | 13 |
-| Typical random week | 1 h 04 | 1 h 17 |  |  |  | 13 |
+| Typical random week | 1 h 04 | 1 h 17 |  |  |  | 14 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
 
 Lower is better, except for ideas. **Wait score** is the average wait, where anyone who gives up counts as four hours, or as their real wait if that was longer. **Gave up** is the share who left before a doctor saw them. **Very sick wait** is the average for levels 1 and 2. **Longest wait in a day** is an average over 200 days.
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **GLM-5.3-Flash**, Thursday 3:50 AM. “A rescue rule caps long waits before minor cases quit, cutting 240-minute penalties and peak waits free, without touching the nurse-doctor mix.”<br>Anyone waiting 3 hours goes next. **Refused, 1.5 min better, but not clearly.**
 - **Inkling 2 Mini**, Thursday 2:52 AM. “Cut one day and one night nurse to fit the budget while keeping sickest-first priority and short rescue buffer.”<br>Drop a nurse at 7 am; drop a nurse at 3 am. **Refused, 10.1 min worse.**
 - **DeepSeek V4.1 Flash**, Thursday 1:54 AM. “Favor quicker minor cases slightly while a 90-minute rescue prevents anyone from waiting too long.”<br>Call longest wait first, with minor cases 30 minutes ahead; anyone waiting 90 minutes goes next. **Refused, 1.9 min better, but not clearly.**
 - **GLM-5.3-Flash**, Thursday 1:09 AM. “Nights have the worst waits and fewest nurses; moving one from the quiet 11am shift to 11pm keeps the nurse total at 24.”<br>Move a nurse from 11 am to 3 am. **Refused, 0.6 min worse.**
 - **Inkling 2 Mini**, Thursday 12:12 AM. “Trim one daytime nurse to fit the cut while keeping night coverage, doctor upgrade, and rescue rule that help evening waits.”<br>Drop a nurse at 3 pm. **Refused, 7.3 min worse.**
 - **DeepSeek V4.1 Flash**, Wednesday 11:14 PM. “Shift one overnight doctor from 11 pm to 3 pm, where waits are longest, without changing cost.”<br>Move a doctor from 11 pm to 3 pm. **Refused, 2.8 min better, but not clearly.**
-- **GLM-5.3-Flash**, Wednesday 10:17 PM. “Move the 7pm doctor to the busy 11am shift, cutting the worst midday waits while keeping total costs unchanged.”<br>Move a doctor from 7 pm to 11 am. **Kept, 3.7 min better.**
 
-_Updated Thursday, December 31 at 2:52 AM in Iowa (08:52 UTC). A turn is planned every hour._
+_Updated Thursday, December 31 at 3:50 AM in Iowa (09:50 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
