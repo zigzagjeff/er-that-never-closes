@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:26:28.766Z",
+ "updated": "2026-12-31T01:23:55.958Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.017,
+ "spent": 0.0173,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -85,7 +85,7 @@
    "name": "GLM-5.3-Flash",
    "maker": "Z.ai",
    "model": "z-ai/glm-5.3-flash",
-   "tries": 10,
+   "tries": 11,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -607,6 +607,15 @@
  ],
  "recent": [
   {
+   "at": "2026-12-31T01:23:57.253Z",
+   "who": "glm",
+   "idea": 11,
+   "text": "Move a doctor from 7 pm to 11 am",
+   "why": "Waits peak from 11 am onward, so shift one doctor from the 7 pm shift into the 11 am shift without changing total cost.",
+   "kept": false,
+   "result": "refused, 6.6 min better, but not clearly"
+  },
+  {
    "at": "2026-12-31T00:26:32.678Z",
    "who": "random",
    "idea": 10,
@@ -956,15 +965,6 @@
    "why": "Shift one low-wait morning nurse to the overcrowded 7 pm shift, opening more evening rooms at no added cost.",
    "kept": false,
    "result": "refused, 1.2 min better, but not clearly"
-  },
-  {
-   "at": "2026-12-29T18:29:05.548Z",
-   "who": "glm",
-   "idea": 1,
-   "text": "Move a doctor from 3 pm to 7 pm",
-   "why": "Move a doctor from the quieter 3 pm shift to the 7 pm shift, which has the worst 156-minute wait, keeping the budget unchanged.",
-   "kept": false,
-   "result": "refused, 23.1 min worse"
   }
  ],
  "weeks": []
