@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:15:19.734Z",
+ "updated": "2027-01-01T16:13:19.008Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0491,
+ "spent": 0.0494,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -421,7 +421,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 23,
+   "tries": 24,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -552,7 +552,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 23,
+   "tries": 24,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -711,6 +711,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2027-01-01T16:13:22.157Z",
+   "who": "random",
+   "idea": 24,
+   "text": "Move a nurse from 11 pm to 3 pm; call sickest first, then longest wait",
+   "why": "",
+   "kept": false,
+   "result": "refused, 12.8 min worse"
+  },
+  {
+   "at": "2027-01-01T16:13:21.935Z",
+   "who": "inkling",
+   "idea": 24,
+   "text": "Drop a nurse at 3 pm; add a doctor at 11 pm",
+   "why": "Cut two day/night nurses, shift budget to a night doctor, keep sick-first and rapid rescue.",
+   "kept": false,
+   "result": "refused, 5.0 min worse"
+  },
   {
    "at": "2027-01-01T15:16:04.161Z",
    "who": "deepseek",
@@ -1052,24 +1070,6 @@
    "why": "Back to 24 nurses to fit budget, keeping the rescue rule that may curb the long evening waits.",
    "kept": false,
    "result": "refused, 0.4 min worse"
-  },
-  {
-   "at": "2026-12-31T11:45:56.814Z",
-   "who": "random",
-   "idea": 14,
-   "text": "Call minor cases first, then longest wait",
-   "why": "",
-   "kept": true,
-   "result": "KEPT, 4.8 min better"
-  },
-  {
-   "at": "2026-12-31T11:45:56.652Z",
-   "who": "inkling",
-   "idea": 14,
-   "text": "Drop a nurse at 7 am; drop a nurse at 7 pm; drop a nurse at 3 am",
-   "why": "Cut one nurse each day and night, keep doctors, and protect peak afternoon plus evening coverage for late arrivals.",
-   "kept": false,
-   "result": "refused, 29.0 min worse"
   }
  ],
  "weeks": []
