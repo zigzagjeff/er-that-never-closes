@@ -15,10 +15,10 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 25 |
-| GLM-5.3-Flash | **43 min** | 1 h 24 | 3.5% | 17 min | 2 h 55 | 25 |
+| GLM-5.3-Flash | **43 min** | 1 h 24 | 3.5% | 17 min | 2 h 55 | 26 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 25 |
 | Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 25 |
-| Typical random week | 54 min | 1 h 17 |  |  |  | 25 |
+| Typical random week | 54 min | 1 h 17 |  |  |  | 26 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
 
 Lower is better, except for ideas. **Wait score** is the average wait, where anyone who gives up counts as four hours, or as their real wait if that was longer. **Gave up** is the share who left before a doctor saw them. **Very sick wait** is the average for levels 1 and 2. **Longest wait in a day** is an average over 200 days.
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **GLM-5.3-Flash**, Friday 2:03 PM. “Close four more beds to fund a third doctor in the busy 3pm shift, cutting the worst afternoon waits cheaply.”<br>Add a doctor at 3 pm; close 4 ward beds. **Refused, 0.8 min worse.**
 - **Inkling 2 Mini**, Friday 1:05 PM. “Shift a doctor from busy-but-low-wait 11am to the 11pm shift where waits are worst &#40;100 min&#41;, keeping nurse count and budget unchanged.”<br>Move a doctor from 11 am to 11 pm. **Refused, 19.6 min worse.**
 - **DeepSeek V4.1 Flash**, Friday 12:08 PM. “Shift one nurse from the low-wait 7 am shift to the overstretched 11 pm shift; total spend stays unchanged and night room capacity rises.”<br>Move a nurse from 7 am to 11 pm. **Refused, 0.5 min better, but not clearly.**
 - **GLM-5.3-Flash**, Friday 11:10 AM. “Move one night nurse and one doctor from the 11pm shift into the 3am shift, where the 86-minute wait is worst.”<br>Move a nurse from 11 pm to 3 am; move a doctor from 11 pm to 3 am. **Refused, 0.7 min better, but not clearly.**
 - **Inkling 2 Mini**, Friday 10:13 AM. “Cut two day&#47;night nurses, shift budget to a night doctor, keep sick-first and rapid rescue.”<br>Drop a nurse at 3 pm; add a doctor at 11 pm. **Refused, 5.0 min worse.**
 - **DeepSeek V4.1 Flash**, Friday 9:16 AM. “Fund extra night nurses by cutting one low-pressure 7 am doctor, staying under budget.”<br>Add a nurse at 11 pm; add a nurse at 3 am; drop a doctor at 7 am. **Refused, 11.2 min worse.**
-- **GLM-5.3-Flash**, Friday 8:18 AM. “Back under budget&#58; drop the extra night doctor; shift one nurse from quiet 11pm to the overloaded 3am shift.”<br>Move a nurse from 11 pm to 3 am. **Refused, 4.2 min worse.**
 
-_Updated Friday, January 1 at 1:05 PM in Iowa (19:05 UTC). A turn is planned every hour._
+_Updated Friday, January 1 at 2:03 PM in Iowa (20:03 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
