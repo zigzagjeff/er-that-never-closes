@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:25:46.317Z",
+ "updated": "2027-01-01T12:23:06.702Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0455,
+ "spent": 0.0461,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -259,7 +259,7 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 22,
+   "tries": 23,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -712,6 +712,15 @@
  ],
  "recent": [
   {
+   "at": "2027-01-01T12:23:22.944Z",
+   "who": "deepseek",
+   "idea": 23,
+   "text": "Move a nurse from 7 am to 11 pm",
+   "why": "Shift one nurse from the lightly waiting 7 am shift to the 11 pm bottleneck to add nighttime room capacity at no extra cost.",
+   "kept": false,
+   "result": "refused, 0.8 min better on the second test, but not clearly"
+  },
+  {
    "at": "2027-01-01T11:25:48.138Z",
    "who": "glm",
    "idea": 23,
@@ -1061,15 +1070,6 @@
    "why": "Cut one day and one night nurse to fit the budget while keeping sickest-first priority and short rescue buffer.",
    "kept": false,
    "result": "refused, 10.1 min worse"
-  },
-  {
-   "at": "2026-12-31T07:54:48.202Z",
-   "who": "deepseek",
-   "idea": 13,
-   "text": "Call longest wait first, with minor cases 30 minutes ahead; anyone waiting 90 minutes goes next",
-   "why": "Favor quicker minor cases slightly while a 90-minute rescue prevents anyone from waiting too long.",
-   "kept": false,
-   "result": "refused, 1.9 min better, but not clearly"
   }
  ],
  "weeks": []
