@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:46:56.101Z",
+ "updated": "2027-01-01T22:44:17.734Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.056,
+ "spent": 0.0564,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -85,7 +85,7 @@
    "name": "GLM-5.3-Flash",
    "maker": "Z.ai",
    "model": "z-ai/glm-5.3-flash",
-   "tries": 26,
+   "tries": 27,
    "kept": 6,
    "missed": 0,
    "plan": {
@@ -712,6 +712,15 @@
  ],
  "recent": [
   {
+   "at": "2027-01-01T22:44:21.036Z",
+   "who": "glm",
+   "idea": 27,
+   "text": "Move a nurse from 11 am to 3 am",
+   "why": "Absorb the cut by trimming one 11am and one 11pm nurse, keeping doctors and beds intact to avoid worsening waits.",
+   "kept": false,
+   "result": "refused, 0.5 min better, but not clearly"
+  },
+  {
    "at": "2027-01-01T21:47:04.154Z",
    "who": "random",
    "idea": 26,
@@ -1061,15 +1070,6 @@
    "why": "Lower the rescue threshold to 90 minutes to cut long waits and abandonment without changing staffing costs.",
    "kept": false,
    "result": "refused, 0.1 min better, but not clearly"
-  },
-  {
-   "at": "2026-12-31T18:15:23.251Z",
-   "who": "glm",
-   "idea": 17,
-   "text": "Hold 2 rooms for minor cases; anyone waiting 2 hours goes next",
-   "why": "Evening/night waits are worst; reserve rooms for minors so they stop queueing behind long room occupants, plus rescue cap on extreme waits.",
-   "kept": false,
-   "result": "refused, 1.6 min better, but not clearly"
   }
  ],
  "weeks": []
