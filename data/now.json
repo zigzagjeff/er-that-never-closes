@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:32:49.007Z",
+ "updated": "2027-01-01T09:30:13.476Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.044,
+ "spent": 0.045,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -255,7 +255,7 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 21,
+   "tries": 22,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -708,6 +708,15 @@
  ],
  "recent": [
   {
+   "at": "2027-01-01T09:31:00.820Z",
+   "who": "deepseek",
+   "idea": 22,
+   "text": "Anyone waiting 90 minutes goes next",
+   "why": "Lowering rescue to 90 minutes cuts long minor-case waits and abandonment while keeping very sick patients first.",
+   "kept": false,
+   "result": "refused, 0.1 min better, but not clearly"
+  },
+  {
    "at": "2027-01-01T08:32:51.862Z",
    "who": "glm",
    "idea": 22,
@@ -1057,15 +1066,6 @@
    "why": "Trim one daytime nurse to fit the cut while keeping night coverage, doctor upgrade, and rescue rule that help evening waits.",
    "kept": false,
    "result": "refused, 7.3 min worse"
-  },
-  {
-   "at": "2026-12-31T05:14:36.783Z",
-   "who": "deepseek",
-   "idea": 12,
-   "text": "Move a doctor from 11 pm to 3 pm",
-   "why": "Shift one overnight doctor from 11 pm to 3 pm, where waits are longest, without changing cost.",
-   "kept": false,
-   "result": "refused, 2.8 min better, but not clearly"
   }
  ],
  "weeks": []

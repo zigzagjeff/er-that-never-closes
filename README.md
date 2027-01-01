@@ -14,7 +14,7 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
-| DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 21 |
+| DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 22 |
 | GLM-5.3-Flash | **44 min** | 1 h 24 | 3.9% | 17 min | 3 h 49 | 22 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 21 |
 | Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 21 |
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **DeepSeek V4.1 Flash**, Friday 3:31 AM. “Lowering rescue to 90 minutes cuts long minor-case waits and abandonment while keeping very sick patients first.”<br>Anyone waiting 90 minutes goes next. **Refused, 0.1 min better, but not clearly.**
 - **GLM-5.3-Flash**, Friday 2:32 AM. “Free change&#58; any patient waiting 60 minutes jumps ahead, cutting the bad 3am tail without touching the tight budget.”<br>Anyone waiting 1 hour goes next. **Refused, 0.8 min better, but not clearly.**
 - **Inkling 2 Mini**, Friday 1:35 AM. “Trim nurse headcount on lighter shifts, keep evening&#47;night staffing, and tighten rescue to shorten long waits.”<br>Drop a nurse at 7 am; drop a nurse at 3 am; anyone waiting 1 hour goes next. **Refused, 14.0 min worse.**
 - **DeepSeek V4.1 Flash**, Friday 12:38 AM. “Shift a doctor from the lightly loaded 7 am shift to 11 pm, where waits are longest.”<br>Move a doctor from 7 am to 11 pm. **Refused, 15.9 min worse.**
 - **GLM-5.3-Flash**, Thursday 11:40 PM. “Shift one doctor and one nurse from the quiet 3am slot to the worst-wait 3pm and 7pm shifts, keeping total staffing and budget unchanged.”<br>Move a nurse from 3 am to 7 pm; move a doctor from 3 am to 7 pm. **Kept, 5.7 min better.**
 - **Inkling 2 Mini**, Thursday 10:43 PM. “Cut the one day and one night nurse, keep sick-first queue and rescue rule, preserve doctors and beds.”<br>Drop a nurse at 7 pm; drop a nurse at 3 am. **Refused, 25.5 min worse.**
-- **DeepSeek V4.1 Flash**, Thursday 9:45 PM. “Shift one nurse from the lightest early-morning load to the 11 pm shift, where waits peak, expanding night room capacity without raising cost.”<br>Move a nurse from 7 am to 11 pm. **Refused, 0.7 min better on the second test, but not clearly.**
 
-_Updated Friday, January 1 at 2:32 AM in Iowa (08:32 UTC). A turn is planned every hour._
+_Updated Friday, January 1 at 3:30 AM in Iowa (09:30 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
