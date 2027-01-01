@@ -14,7 +14,7 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
-| DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 20 |
+| DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 21 |
 | GLM-5.3-Flash | **44 min** | 1 h 24 | 3.9% | 17 min | 3 h 49 | 21 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 20 |
 | Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 20 |
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **DeepSeek V4.1 Flash**, Friday 12:38 AM. “Shift a doctor from the lightly loaded 7 am shift to 11 pm, where waits are longest.”<br>Move a doctor from 7 am to 11 pm. **Refused, 15.9 min worse.**
 - **GLM-5.3-Flash**, Thursday 11:40 PM. “Shift one doctor and one nurse from the quiet 3am slot to the worst-wait 3pm and 7pm shifts, keeping total staffing and budget unchanged.”<br>Move a nurse from 3 am to 7 pm; move a doctor from 3 am to 7 pm. **Kept, 5.7 min better.**
 - **Inkling 2 Mini**, Thursday 10:43 PM. “Cut the one day and one night nurse, keep sick-first queue and rescue rule, preserve doctors and beds.”<br>Drop a nurse at 7 pm; drop a nurse at 3 am. **Refused, 25.5 min worse.**
 - **DeepSeek V4.1 Flash**, Thursday 9:45 PM. “Shift one nurse from the lightest early-morning load to the 11 pm shift, where waits peak, expanding night room capacity without raising cost.”<br>Move a nurse from 7 am to 11 pm. **Refused, 0.7 min better on the second test, but not clearly.**
 - **GLM-5.3-Flash**, Thursday 8:54 PM. “Move a night nurse to the 3 pm peak, keeping total at 24 to stay within the cheaper staffing cap.”<br>Move a nurse from 11 pm to 3 pm. **Refused, 3.7 min worse.**
 - **Inkling 2 Mini**, Thursday 7:57 PM. “Keep sick-first fast triage, cut one nurse by day and night, keep 41 beds and current urgent rescue.”<br>Drop a nurse at 7 am; drop a nurse at 7 pm. **Refused, 23.6 min worse.**
-- **DeepSeek V4.1 Flash**, Thursday 6:59 PM. “Reduce the level-3 head start so minor cases are not starved; the rescue rule still caps waits.”<br>Call longest wait first. **Refused, 1.0 min better, but not clearly.**
 
-_Updated Thursday, December 31 at 11:40 PM in Iowa (05:40 UTC). A turn is planned every hour._
+_Updated Friday, January 1 at 12:38 AM in Iowa (06:38 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
