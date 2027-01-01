@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:08:14.065Z",
+ "updated": "2027-01-01T19:05:50.615Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.054,
+ "spent": 0.0542,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -421,7 +421,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 24,
+   "tries": 25,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -552,7 +552,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 24,
+   "tries": 25,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -711,6 +711,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2027-01-01T19:05:53.175Z",
+   "who": "random",
+   "idea": 25,
+   "text": "Move a nurse from 11 am to 7 pm; drop a doctor at 7 pm",
+   "why": "",
+   "kept": false,
+   "result": "refused, 30.0 min worse"
+  },
+  {
+   "at": "2027-01-01T19:05:53.031Z",
+   "who": "inkling",
+   "idea": 25,
+   "text": "Move a doctor from 11 am to 11 pm",
+   "why": "Shift a doctor from busy-but-low-wait 11am to the 11pm shift where waits are worst (100 min), keeping nurse count and budget unchanged.",
+   "kept": false,
+   "result": "refused, 19.6 min worse"
+  },
   {
    "at": "2027-01-01T18:08:35.762Z",
    "who": "deepseek",
@@ -1052,24 +1070,6 @@
    "why": "Budget is tight so keep staffing; a 90-minute rescue rule cuts long night and evening waits, reducing costly walkouts.",
    "kept": false,
    "result": "refused, 1.6 min worse"
-  },
-  {
-   "at": "2026-12-31T14:39:15.260Z",
-   "who": "random",
-   "idea": 15,
-   "text": "Anyone waiting 390 minutes goes next",
-   "why": "",
-   "kept": false,
-   "result": "refused, 0.1 min worse"
-  },
-  {
-   "at": "2026-12-31T14:39:15.030Z",
-   "who": "inkling",
-   "idea": 15,
-   "text": "Move a nurse from 7 pm to 11 pm",
-   "why": "Night shifts (7pm, 11pm) show the worst waits; shift one nurse from 7pm to 11pm while keeping 25 nurses total.",
-   "kept": false,
-   "result": "refused, 5.4 min worse"
   }
  ],
  "weeks": []
