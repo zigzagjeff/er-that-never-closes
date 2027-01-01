@@ -16,8 +16,8 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 20 |
 | GLM-5.3-Flash | **46 min** | 1 h 24 | 4.2% | 14 min | 3 h 53 | 20 |
-| Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 19 |
-| Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 19 |
+| Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 20 |
+| Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 20 |
 | Typical random week | 58 min | 1 h 17 |  |  |  | 20 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
 
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **Inkling 2 Mini**, Thursday 10:43 PM. “Cut the one day and one night nurse, keep sick-first queue and rescue rule, preserve doctors and beds.”<br>Drop a nurse at 7 pm; drop a nurse at 3 am. **Refused, 25.5 min worse.**
 - **DeepSeek V4.1 Flash**, Thursday 9:45 PM. “Shift one nurse from the lightest early-morning load to the 11 pm shift, where waits peak, expanding night room capacity without raising cost.”<br>Move a nurse from 7 am to 11 pm. **Refused, 0.7 min better on the second test, but not clearly.**
 - **GLM-5.3-Flash**, Thursday 8:54 PM. “Move a night nurse to the 3 pm peak, keeping total at 24 to stay within the cheaper staffing cap.”<br>Move a nurse from 11 pm to 3 pm. **Refused, 3.7 min worse.**
 - **Inkling 2 Mini**, Thursday 7:57 PM. “Keep sick-first fast triage, cut one nurse by day and night, keep 41 beds and current urgent rescue.”<br>Drop a nurse at 7 am; drop a nurse at 7 pm. **Refused, 23.6 min worse.**
 - **DeepSeek V4.1 Flash**, Thursday 6:59 PM. “Reduce the level-3 head start so minor cases are not starved; the rescue rule still caps waits.”<br>Call longest wait first. **Refused, 1.0 min better, but not clearly.**
 - **GLM-5.3-Flash**, Thursday 6:01 PM. “Move the two idle night doctors to the busy 3 pm and 7 pm shifts, cutting afternoon waits at no extra cost.”<br>Move a doctor from 11 pm to 3 pm; move a doctor from 3 am to 7 pm. **Refused, 4.3 min worse.**
-- **Inkling 2 Mini**, Thursday 5:04 PM. “Trim one 3pm day-shift nurse and one 11pm night nurse, keep doctors and beds, pull rescue earlier to cut long waits.”<br>Drop a nurse at 3 pm; drop a nurse at 7 pm; drop a nurse at 11 pm; anyone waiting 90 minutes goes next. **Refused, 55.6 min worse.**
 
-_Updated Thursday, December 31 at 9:44 PM in Iowa (03:44 UTC). A turn is planned every hour._
+_Updated Thursday, December 31 at 10:42 PM in Iowa (04:42 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
