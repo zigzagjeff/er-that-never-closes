@@ -1,7 +1,7 @@
 {
  "week": 1,
- "turn": 66,
- "count": 88,
+ "turn": 67,
+ "count": 89,
  "start": {
   "score": 83.6,
   "mean": 75.6,
@@ -31,38 +31,11 @@
     "beds": 41,
     "rooms": 0,
     "hold": 0,
-    "head": 100000,
+    "head": 240,
     "newest": false,
-    "rescue": 0
+    "rescue": 120
    },
    "plans": [
-    {
-     "plan": {
-      "nurses": [
-       4,
-       5,
-       4,
-       4,
-       4,
-       3
-      ],
-      "doctors": [
-       2,
-       2,
-       2,
-       3,
-       1,
-       1
-      ],
-      "beds": 45,
-      "rooms": 0,
-      "hold": 0,
-      "head": 100000,
-      "newest": false,
-      "rescue": 0
-     },
-     "since": "2026-12-30T22:46:06.855Z"
-    },
     {
      "plan": {
       "nurses": [
@@ -143,11 +116,38 @@
       "rescue": 0
      },
      "since": "2027-01-01T05:40:33.758Z"
+    },
+    {
+     "plan": {
+      "nurses": [
+       4,
+       5,
+       4,
+       5,
+       4,
+       2
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       3,
+       2,
+       1
+      ],
+      "beds": 41,
+      "rooms": 0,
+      "hold": 0,
+      "head": 240,
+      "newest": false,
+      "rescue": 120
+     },
+     "since": "2027-01-01T11:25:48.138Z"
     }
    ],
-   "day": 6144,
-   "tries": 22,
-   "kept": 5,
+   "day": 6264,
+   "tries": 23,
+   "kept": 6,
    "missed": 0,
    "steps": [
     [
@@ -169,14 +169,18 @@
     [
      21,
      44.4
+    ],
+    [
+     23,
+     43.4
     ]
    ],
    "board": {
-    "score": 44.4,
-    "mean": 39,
-    "longest": 229,
-    "left": 0.0388,
-    "sick": 17.1
+    "score": 43.4,
+    "mean": 37.7,
+    "longest": 175,
+    "left": 0.0347,
+    "sick": 16.7
    }
   },
   "deepseek": {

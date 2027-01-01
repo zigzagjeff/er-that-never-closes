@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:28:28.272Z",
+ "updated": "2027-01-01T11:25:46.317Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0453,
+ "spent": 0.0455,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -85,8 +85,8 @@
    "name": "GLM-5.3-Flash",
    "maker": "Z.ai",
    "model": "z-ai/glm-5.3-flash",
-   "tries": 22,
-   "kept": 5,
+   "tries": 23,
+   "kept": 6,
    "missed": 0,
    "plan": {
     "nurses": [
@@ -108,38 +108,11 @@
     "beds": 41,
     "rooms": 0,
     "hold": 0,
-    "head": 100000,
+    "head": 240,
     "newest": false,
-    "rescue": 0
+    "rescue": 120
    },
    "plans": [
-    {
-     "plan": {
-      "nurses": [
-       4,
-       5,
-       4,
-       4,
-       4,
-       3
-      ],
-      "doctors": [
-       2,
-       2,
-       2,
-       3,
-       1,
-       1
-      ],
-      "beds": 45,
-      "rooms": 0,
-      "hold": 0,
-      "head": 100000,
-      "newest": false,
-      "rescue": 0
-     },
-     "since": "2026-12-30T22:46:06.855Z"
-    },
     {
      "plan": {
       "nurses": [
@@ -220,6 +193,33 @@
       "rescue": 0
      },
      "since": "2027-01-01T05:40:33.758Z"
+    },
+    {
+     "plan": {
+      "nurses": [
+       4,
+       5,
+       4,
+       5,
+       4,
+       2
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       3,
+       2,
+       1
+      ],
+      "beds": 41,
+      "rooms": 0,
+      "hold": 0,
+      "head": 240,
+      "newest": false,
+      "rescue": 120
+     },
+     "since": "2027-01-01T11:25:48.138Z"
     }
    ],
    "steps": [
@@ -242,13 +242,17 @@
     [
      21,
      44.4
+    ],
+    [
+     23,
+     43.4
     ]
    ],
-   "score": 44.4,
-   "mean": 39,
-   "longest": 229,
-   "left": 0.0388,
-   "sick": 17.1
+   "score": 43.4,
+   "mean": 37.7,
+   "longest": 175,
+   "left": 0.0347,
+   "sick": 16.7
   },
   {
    "id": "deepseek",
@@ -708,6 +712,15 @@
  ],
  "recent": [
   {
+   "at": "2027-01-01T11:25:48.138Z",
+   "who": "glm",
+   "idea": 23,
+   "text": "Call longest wait first, with sick patients 4 hours ahead; anyone waiting 2 hours goes next",
+   "why": "Absolute sick-first lets minor cases wait until they leave; a moderate head start plus a 120-minute rescue rule should cut long waits cheaply without staff changes.",
+   "kept": true,
+   "result": "KEPT, 1.3 min better"
+  },
+  {
    "at": "2027-01-01T10:28:31.394Z",
    "who": "random",
    "idea": 22,
@@ -1057,15 +1070,6 @@
    "why": "Favor quicker minor cases slightly while a 90-minute rescue prevents anyone from waiting too long.",
    "kept": false,
    "result": "refused, 1.9 min better, but not clearly"
-  },
-  {
-   "at": "2026-12-31T07:09:34.261Z",
-   "who": "glm",
-   "idea": 13,
-   "text": "Move a nurse from 11 am to 3 am",
-   "why": "Nights have the worst waits and fewest nurses; moving one from the quiet 11am shift to 11pm keeps the nurse total at 24.",
-   "kept": false,
-   "result": "refused, 0.6 min worse"
   }
  ],
  "weeks": []
