@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:42:56.763Z",
+ "updated": "2027-01-01T05:40:27.737Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0421,
+ "spent": 0.0425,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -85,25 +85,25 @@
    "name": "GLM-5.3-Flash",
    "maker": "Z.ai",
    "model": "z-ai/glm-5.3-flash",
-   "tries": 20,
-   "kept": 4,
+   "tries": 21,
+   "kept": 5,
    "missed": 0,
    "plan": {
     "nurses": [
      4,
      5,
      4,
+     5,
      4,
-     4,
-     3
+     2
     ],
     "doctors": [
      2,
      3,
      2,
+     3,
      2,
-     2,
-     2
+     1
     ],
     "beds": 41,
     "rooms": 0,
@@ -113,33 +113,6 @@
     "rescue": 0
    },
    "plans": [
-    {
-     "plan": {
-      "nurses": [
-       5,
-       5,
-       4,
-       4,
-       3,
-       3
-      ],
-      "doctors": [
-       2,
-       2,
-       2,
-       3,
-       1,
-       1
-      ],
-      "beds": 45,
-      "rooms": 0,
-      "hold": 0,
-      "head": 100000,
-      "newest": false,
-      "rescue": 0
-     },
-     "since": "2026-12-30T14:07:27.143Z"
-    },
     {
      "plan": {
       "nurses": [
@@ -220,6 +193,33 @@
       "rescue": 0
      },
      "since": "2026-12-31T21:08:12.774Z"
+    },
+    {
+     "plan": {
+      "nurses": [
+       4,
+       5,
+       4,
+       5,
+       4,
+       2
+      ],
+      "doctors": [
+       2,
+       3,
+       2,
+       3,
+       2,
+       1
+      ],
+      "beds": 41,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 0
+     },
+     "since": "2027-01-01T05:40:33.758Z"
     }
    ],
    "steps": [
@@ -238,13 +238,17 @@
     [
      18,
      45.9
+    ],
+    [
+     21,
+     44.4
     ]
    ],
-   "score": 45.9,
-   "mean": 40.7,
-   "longest": 233,
-   "left": 0.0415,
-   "sick": 13.7
+   "score": 44.4,
+   "mean": 39,
+   "longest": 229,
+   "left": 0.0388,
+   "sick": 17.1
   },
   {
    "id": "deepseek",
@@ -704,6 +708,15 @@
  ],
  "recent": [
   {
+   "at": "2027-01-01T05:40:33.758Z",
+   "who": "glm",
+   "idea": 21,
+   "text": "Move a nurse from 3 am to 7 pm; move a doctor from 3 am to 7 pm",
+   "why": "Shift one doctor and one nurse from the quiet 3am slot to the worst-wait 3pm and 7pm shifts, keeping total staffing and budget unchanged.",
+   "kept": true,
+   "result": "KEPT, 5.7 min better"
+  },
+  {
    "at": "2027-01-01T04:43:00.916Z",
    "who": "random",
    "idea": 20,
@@ -1053,15 +1066,6 @@
    "why": "Move a doctor from low-volume late night to the 3 pm peak and rescue patients waiting 180 minutes.",
    "kept": false,
    "result": "refused, 0.5 min worse"
-  },
-  {
-   "at": "2026-12-31T01:23:57.253Z",
-   "who": "glm",
-   "idea": 11,
-   "text": "Move a doctor from 7 pm to 11 am",
-   "why": "Waits peak from 11 am onward, so shift one doctor from the 7 pm shift into the 11 am shift without changing total cost.",
-   "kept": false,
-   "result": "refused, 6.6 min better, but not clearly"
   }
  ],
  "weeks": []
