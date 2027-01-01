@@ -14,7 +14,7 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
-| DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 24 |
+| DeepSeek V4.1 Flash | **29 min** | 41 min | 2.0% | 11 min | 1 h 56 | 25 |
 | GLM-5.3-Flash | **43 min** | 1 h 24 | 3.5% | 17 min | 2 h 55 | 25 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 24 |
 | Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 24 |
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **DeepSeek V4.1 Flash**, Friday 12:08 PM. “Shift one nurse from the low-wait 7 am shift to the overstretched 11 pm shift; total spend stays unchanged and night room capacity rises.”<br>Move a nurse from 7 am to 11 pm. **Refused, 0.5 min better, but not clearly.**
 - **GLM-5.3-Flash**, Friday 11:10 AM. “Move one night nurse and one doctor from the 11pm shift into the 3am shift, where the 86-minute wait is worst.”<br>Move a nurse from 11 pm to 3 am; move a doctor from 11 pm to 3 am. **Refused, 0.7 min better, but not clearly.**
 - **Inkling 2 Mini**, Friday 10:13 AM. “Cut two day&#47;night nurses, shift budget to a night doctor, keep sick-first and rapid rescue.”<br>Drop a nurse at 3 pm; add a doctor at 11 pm. **Refused, 5.0 min worse.**
 - **DeepSeek V4.1 Flash**, Friday 9:16 AM. “Fund extra night nurses by cutting one low-pressure 7 am doctor, staying under budget.”<br>Add a nurse at 11 pm; add a nurse at 3 am; drop a doctor at 7 am. **Refused, 11.2 min worse.**
 - **GLM-5.3-Flash**, Friday 8:18 AM. “Back under budget&#58; drop the extra night doctor; shift one nurse from quiet 11pm to the overloaded 3am shift.”<br>Move a nurse from 11 pm to 3 am. **Refused, 4.2 min worse.**
 - **Inkling 2 Mini**, Friday 7:20 AM. “Trims one nurse in day and night shifts for lighter flow while adding an 11 pm doctor to attack the worst wait.”<br>Drop a nurse at 7 am; drop a nurse at 3 am; add a doctor at 11 pm. **Refused, 7.9 min worse.**
-- **DeepSeek V4.1 Flash**, Friday 6:23 AM. “Shift one nurse from the lightly waiting 7 am shift to the 11 pm bottleneck to add nighttime room capacity at no extra cost.”<br>Move a nurse from 7 am to 11 pm. **Refused, 0.8 min better on the second test, but not clearly.**
 
-_Updated Friday, January 1 at 11:10 AM in Iowa (17:10 UTC). A turn is planned every hour._
+_Updated Friday, January 1 at 12:08 PM in Iowa (18:08 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
