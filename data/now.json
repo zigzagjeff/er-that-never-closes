@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:27:16.300Z",
+ "updated": "2027-01-02T06:25:06.859Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0662,
+ "spent": 0.0665,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -425,7 +425,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 28,
+   "tries": 29,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -556,7 +556,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 28,
+   "tries": 29,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -715,6 +715,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2027-01-02T06:25:09.684Z",
+   "who": "random",
+   "idea": 29,
+   "text": "Call longest wait first, with sick patients 22 hours ahead",
+   "why": "",
+   "kept": false,
+   "result": "refused, 3.8 min worse"
+  },
+  {
+   "at": "2027-01-02T06:25:09.451Z",
+   "who": "inkling",
+   "idea": 29,
+   "text": "Move a nurse from 3 am to 7 pm",
+   "why": "Waits balloon 7pm-11pm; shift a 3am nurse to 7pm to cover the worst stretch without breaking the budget.",
+   "kept": false,
+   "result": "refused, 2.8 min better, but not clearly"
+  },
   {
    "at": "2027-01-02T05:27:49.692Z",
    "who": "deepseek",
@@ -1056,24 +1074,6 @@
    "why": "Move a night nurse to the 3 pm peak, keeping total at 24 to stay within the cheaper staffing cap.",
    "kept": false,
    "result": "refused, 3.7 min worse"
-  },
-  {
-   "at": "2027-01-01T01:57:07.169Z",
-   "who": "random",
-   "idea": 19,
-   "text": "Anyone waiting 1 hour goes next",
-   "why": "",
-   "kept": false,
-   "result": "refused, 1.8 min worse"
-  },
-  {
-   "at": "2027-01-01T01:57:06.960Z",
-   "who": "inkling",
-   "idea": 19,
-   "text": "Drop a nurse at 7 am; drop a nurse at 7 pm",
-   "why": "Keep sick-first fast triage, cut one nurse by day and night, keep 41 beds and current urgent rescue.",
-   "kept": false,
-   "result": "refused, 23.6 min worse"
   }
  ],
  "weeks": []
