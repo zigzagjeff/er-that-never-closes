@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:34:24.040Z",
+ "updated": "2027-01-02T03:32:15.697Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0645,
+ "spent": 0.0648,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -425,7 +425,7 @@
    "name": "Inkling 2 Mini",
    "maker": "Thinking Machines",
    "model": "thinkingmachines/inkling-2-mini",
-   "tries": 27,
+   "tries": 28,
    "kept": 2,
    "missed": 0,
    "plan": {
@@ -556,7 +556,7 @@
    "name": "Random search",
    "maker": "no model",
    "model": null,
-   "tries": 27,
+   "tries": 28,
    "kept": 3,
    "missed": 0,
    "plan": {
@@ -715,6 +715,24 @@
   }
  ],
  "recent": [
+  {
+   "at": "2027-01-02T03:32:20.982Z",
+   "who": "random",
+   "idea": 28,
+   "text": "Move a nurse from 3 am to 3 pm",
+   "why": "",
+   "kept": false,
+   "result": "refused, 6.6 min worse"
+  },
+  {
+   "at": "2027-01-02T03:32:20.526Z",
+   "who": "inkling",
+   "idea": 28,
+   "text": "Add a doctor at 11 pm; add a doctor at 3 am; close 4 ward beds",
+   "why": "Move capacity to the late-night peaks: add two night doctors and fund it by closing four ward beds.",
+   "kept": false,
+   "result": "refused, 0.6 min better on the second test, but not clearly"
+  },
   {
    "at": "2027-01-02T02:34:57.802Z",
    "who": "deepseek",
@@ -1056,24 +1074,6 @@
    "why": "Move the two idle night doctors to the busy 3 pm and 7 pm shifts, cutting afternoon waits at no extra cost.",
    "kept": false,
    "result": "refused, 4.3 min worse"
-  },
-  {
-   "at": "2026-12-31T23:04:22.366Z",
-   "who": "random",
-   "idea": 18,
-   "text": "Move a doctor from 7 pm to 11 am; call longest wait first, with minor cases 150 minutes ahead",
-   "why": "",
-   "kept": false,
-   "result": "refused, 28.1 min worse"
-  },
-  {
-   "at": "2026-12-31T23:04:22.203Z",
-   "who": "inkling",
-   "idea": 18,
-   "text": "Drop a nurse at 3 pm; drop a nurse at 7 pm; drop a nurse at 11 pm; anyone waiting 90 minutes goes next",
-   "why": "Trim one 3pm day-shift nurse and one 11pm night nurse, keep doctors and beds, pull rescue earlier to cut long waits.",
-   "kept": false,
-   "result": "refused, 55.6 min worse"
   }
  ],
  "weeks": []
