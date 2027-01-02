@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:36:50.750Z",
+ "updated": "2027-01-02T02:34:24.040Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0606,
+ "spent": 0.0645,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -259,16 +259,16 @@
    "name": "DeepSeek V4.1 Flash",
    "maker": "DeepSeek",
    "model": "deepseek/deepseek-v4.1-flash-1214",
-   "tries": 27,
-   "kept": 3,
+   "tries": 28,
+   "kept": 4,
    "missed": 0,
    "plan": {
     "nurses": [
-     5,
-     5,
-     5,
-     5,
      4,
+     5,
+     5,
+     5,
+     5,
      4
     ],
     "doctors": [
@@ -287,33 +287,6 @@
     "rescue": 120
    },
    "plans": [
-    {
-     "plan": {
-      "nurses": [
-       5,
-       5,
-       5,
-       3,
-       3,
-       3
-      ],
-      "doctors": [
-       2,
-       3,
-       2,
-       2,
-       1,
-       1
-      ],
-      "beds": 45,
-      "rooms": 0,
-      "hold": 0,
-      "head": 100000,
-      "newest": false,
-      "rescue": 0
-     },
-     "since": null
-    },
     {
      "plan": {
       "nurses": [
@@ -394,6 +367,33 @@
       "rescue": 120
      },
      "since": "2026-12-31T13:41:41.003Z"
+    },
+    {
+     "plan": {
+      "nurses": [
+       4,
+       5,
+       5,
+       5,
+       5,
+       4
+      ],
+      "doctors": [
+       2,
+       3,
+       3,
+       3,
+       2,
+       1
+      ],
+      "beds": 37,
+      "rooms": 0,
+      "hold": 0,
+      "head": 100000,
+      "newest": false,
+      "rescue": 120
+     },
+     "since": "2027-01-02T02:34:57.802Z"
     }
    ],
    "steps": [
@@ -408,13 +408,17 @@
     [
      15,
      28.8
+    ],
+    [
+     28,
+     27.7
     ]
    ],
-   "score": 28.8,
-   "mean": 25.4,
-   "longest": 116,
-   "left": 0.0204,
-   "sick": 10.5
+   "score": 27.7,
+   "mean": 24.3,
+   "longest": 106,
+   "left": 0.0195,
+   "sick": 10
   },
   {
    "id": "inkling",
@@ -711,6 +715,15 @@
   }
  ],
  "recent": [
+  {
+   "at": "2027-01-02T02:34:57.802Z",
+   "who": "deepseek",
+   "idea": 28,
+   "text": "Move a nurse from 7 am to 11 pm",
+   "why": "Moves one nurse from low-wait early morning to the worst 11 pm shift and stays within budget.",
+   "kept": true,
+   "result": "KEPT, 1.4 min better"
+  },
   {
    "at": "2027-01-02T01:37:07.884Z",
    "who": "glm",
@@ -1061,15 +1074,6 @@
    "why": "Trim one 3pm day-shift nurse and one 11pm night nurse, keep doctors and beds, pull rescue earlier to cut long waits.",
    "kept": false,
    "result": "refused, 55.6 min worse"
-  },
-  {
-   "at": "2026-12-31T22:06:26.173Z",
-   "who": "deepseek",
-   "idea": 18,
-   "text": "Move a nurse from 7 am to 11 pm",
-   "why": "Shift one nurse from the low-wait 7 am shift to 11 pm, adding two night rooms where waits peak at 44 minutes.",
-   "kept": false,
-   "result": "refused, 0.0 min worse"
   }
  ],
  "weeks": []
