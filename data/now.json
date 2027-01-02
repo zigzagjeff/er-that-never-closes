@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:25:06.859Z",
+ "updated": "2027-01-02T07:22:24.430Z",
  "week": 1,
  "name": "A budget cut",
  "text": "One nurse fewer by day and one fewer by night, for 56 patients a day instead of 62.",
@@ -77,7 +77,7 @@
   44.1,
   44.1
  ],
- "spent": 0.0665,
+ "spent": 0.0669,
  "ledger": "ledger/week-001.jsonl",
  "players": [
   {
@@ -85,7 +85,7 @@
    "name": "GLM-5.3-Flash",
    "maker": "Z.ai",
    "model": "z-ai/glm-5.3-flash",
-   "tries": 29,
+   "tries": 30,
    "kept": 6,
    "missed": 0,
    "plan": {
@@ -716,6 +716,15 @@
  ],
  "recent": [
   {
+   "at": "2027-01-02T07:22:34.927Z",
+   "who": "glm",
+   "idea": 30,
+   "text": "Move a doctor from 11 am to 3 am",
+   "why": "Move one surplus 11 am doctor to the 3 am shift, where the 86-minute wait is worst, at no extra cost.",
+   "kept": false,
+   "result": "refused, 9.3 min worse"
+  },
+  {
    "at": "2027-01-02T06:25:09.684Z",
    "who": "random",
    "idea": 29,
@@ -1065,15 +1074,6 @@
    "why": "Shift one nurse from the lightest early-morning load to the 11 pm shift, where waits peak, expanding night room capacity without raising cost.",
    "kept": false,
    "result": "refused, 0.7 min better on the second test, but not clearly"
-  },
-  {
-   "at": "2027-01-01T02:54:24.599Z",
-   "who": "glm",
-   "idea": 20,
-   "text": "Move a nurse from 11 pm to 3 pm",
-   "why": "Move a night nurse to the 3 pm peak, keeping total at 24 to stay within the cheaper staffing cap.",
-   "kept": false,
-   "result": "refused, 3.7 min worse"
   }
  ],
  "weeks": []
