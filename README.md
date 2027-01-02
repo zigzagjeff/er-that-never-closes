@@ -15,10 +15,10 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 | Player | Wait score | After 5 ideas | Gave up | Very sick wait | Longest wait in a day | Ideas |
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **28 min** | 41 min | 1.9% | 10 min | 1 h 46 | 28 |
-| GLM-5.3-Flash | **43 min** | 1 h 24 | 3.5% | 17 min | 2 h 55 | 28 |
+| GLM-5.3-Flash | **43 min** | 1 h 24 | 3.5% | 17 min | 2 h 55 | 29 |
 | Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 28 |
 | Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 28 |
-| Typical random week | 53 min | 1 h 17 |  |  |  | 28 |
+| Typical random week | 53 min | 1 h 17 |  |  |  | 29 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
 
 Lower is better, except for ideas. **Wait score** is the average wait, where anyone who gives up counts as four hours, or as their real wait if that was longer. **Gave up** is the share who left before a doctor saw them. **Very sick wait** is the average for levels 1 and 2. **Longest wait in a day** is an average over 200 days.
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **GLM-5.3-Flash**, Friday 10:30 PM. “3 am waits are worst &#40;86 min&#41;; move the 7 pm doctor there for the same budget, balancing load across the day.”<br>Move a doctor from 7 pm to 3 am. **Refused, 4.7 min worse.**
 - **Inkling 2 Mini**, Friday 9:32 PM. “Move capacity to the late-night peaks&#58; add two night doctors and fund it by closing four ward beds.”<br>Add a doctor at 11 pm; add a doctor at 3 am; close 4 ward beds. **Refused, 0.6 min better on the second test, but not clearly.**
 - **DeepSeek V4.1 Flash**, Friday 8:34 PM. “Moves one nurse from low-wait early morning to the worst 11 pm shift and stays within budget.”<br>Move a nurse from 7 am to 11 pm. **Kept, 1.4 min better.**
 - **GLM-5.3-Flash**, Friday 7:37 PM. “Shift one doctor from the slack 7pm shift &#40;28-min wait&#41; to overloaded 3pm &#40;46-min wait&#41;; this free rebalance cuts afternoon backlog that cascades into evening and night waits.”<br>Move a doctor from 7 pm to 3 pm. **Refused, 1.9 min worse.**
 - **Inkling 2 Mini**, Friday 6:39 PM. “Evening waits are worst; trade 4 beds for a night doctor at 11 pm to clear late-shift backlog.”<br>Add a doctor at 11 pm; close 4 ward beds. **Refused, 16.5 min worse.**
 - **DeepSeek V4.1 Flash**, Friday 5:41 PM. “Move one nurse from 7am to 11pm, covering more rooms when waits are highest while 7am has spare capacity.”<br>Move a nurse from 7 am to 11 pm. **Refused, 0.3 min better on the second test, but not clearly.**
-- **GLM-5.3-Flash**, Friday 4:44 PM. “Absorb the cut by trimming one 11am and one 11pm nurse, keeping doctors and beds intact to avoid worsening waits.”<br>Move a nurse from 11 am to 3 am. **Refused, 0.5 min better, but not clearly.**
 
-_Updated Friday, January 1 at 9:32 PM in Iowa (03:32 UTC). A turn is planned every hour._
+_Updated Friday, January 1 at 10:29 PM in Iowa (04:29 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
