@@ -16,8 +16,8 @@ One nurse fewer by day and one fewer by night, for 56 patients a day instead of 
 |---|--:|--:|--:|--:|--:|--:|
 | DeepSeek V4.1 Flash | **28 min** | 41 min | 1.9% | 10 min | 1 h 46 | 31 |
 | GLM-5.3-Flash | **43 min** | 1 h 24 | 3.5% | 17 min | 3 h 05 | 31 |
-| Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 30 |
-| Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 30 |
+| Inkling 2 Mini | **53 min** | 1 h 24 | 4.0% | 16 min | 3 h 40 | 31 |
+| Random guessing | **54 min** | 1 h 04 | 3.6% | 17 min | 4 h 20 | 31 |
 | Typical random week | 52 min | 1 h 17 |  |  |  | 31 |
 | No changes | 1 h 24 |  | 7.6% | 29 min | 7 h 29 |  |
 
@@ -31,14 +31,14 @@ The dashed line is the middle of 60 separate weeks of random guessing on this pr
 
 The quote is the model's own reason. The line under it is what its plan really changed. Sometimes the two disagree.
 
+- **Inkling 2 Mini**, Saturday 5:54 AM. “Match the budget cut by dropping one nurse each in day and night shifts while keeping level 1&#47;2-first priority and rescue rule that worked.”<br>Drop a nurse at 3 pm; drop a nurse at 3 am. **Refused, 15.7 min worse.**
 - **DeepSeek V4.1 Flash**, Saturday 4:56 AM. “Move one overnight doctor from the lightly loaded 11 pm shift to the 11 am peak, where arrivals are highest.”<br>Move a doctor from 11 pm to 11 am. **Refused, 7.2 min worse.**
 - **GLM-5.3-Flash**, Saturday 3:58 AM. “Move a nurse and doctor into the busy 3 pm shift, where waits peak, keeping all staffing costs unchanged.”<br>Move a nurse from 7 pm to 3 pm; move a doctor from 7 pm to 3 pm. **Kept, 2.2 min better.**
 - **Inkling 2 Mini**, Saturday 3:01 AM. “Trim nurses to the cut, rebalance day&#47;night, fund one extra late-night doctor by closing 4 beds, keeping sick-first ordering and rescue rule.”<br>Drop a nurse at 11 am; add a doctor at 3 am; close 4 ward beds. **Refused, 4.2 min worse.**
 - **DeepSeek V4.1 Flash**, Saturday 2:20 AM. “Lowering the rescue threshold to 60 minutes lets long-waiting minor cases move ahead sooner, trimming tail waits without changing staffing costs.”<br>Anyone waiting 1 hour goes next. **Refused, 0.0 min worse.**
 - **GLM-5.3-Flash**, Saturday 1:22 AM. “Move one surplus 11 am doctor to the 3 am shift, where the 86-minute wait is worst, at no extra cost.”<br>Move a doctor from 11 am to 3 am. **Refused, 9.3 min worse.**
-- **Inkling 2 Mini**, Saturday 12:25 AM. “Waits balloon 7pm-11pm; shift a 3am nurse to 7pm to cover the worst stretch without breaking the budget.”<br>Move a nurse from 3 am to 7 pm. **Refused, 2.8 min better, but not clearly.**
 
-_Updated Saturday, January 2 at 4:56 AM in Iowa (10:56 UTC). A turn is planned every hour._
+_Updated Saturday, January 2 at 5:54 AM in Iowa (11:54 UTC). A turn is planned every hour._
 <!-- /LIVE -->
 
 ## The ER
